@@ -60,11 +60,11 @@ const STRINGS = {
     tr: 'Sana bir hediye gönderdi', ar: 'أرسل لك هدية', en: 'Sent you a gift', de: 'hat dir ein Geschenk geschickt', ru: 'отправил(а) вам подарок',
   },
   'push.super.title': {
-    tr: 'Süper beğeni', ar: 'إعجاب خارق', en: 'Super like', de: 'Super-Like', ru: 'Суперлайк',
+    tr: 'Süper beğeni', ar: 'سوبر لايك', en: 'Super like', de: 'Super-Like', ru: 'Суперлайк',
   },
   'push.super.body': {
     tr: '{name} seni süper beğendi.',
-    ar: '{name} أرسل لك إعجابًا خارقًا.',
+    ar: '{name} أرسل لك سوبر لايك.',
     en: '{name} sent you a super like.',
     de: '{name} hat dir einen Super-Like geschickt.',
     ru: '{name} отправил(а) вам суперлайк.',
