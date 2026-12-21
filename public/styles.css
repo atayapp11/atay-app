@@ -1,36 +1,62 @@
+/* ---------- type: IBM Plex Sans + IBM Plex Sans Arabic, self-hosted (SIL OFL) ----------
+   One design family across Turkish, English, German, Russian and Arabic. The Latin and
+   Cyrillic faces are the variable weight axis (100-700); Arabic ships as three static
+   weights. No CDN at runtime: every file below lives in /public/fonts. */
+@font-face {
+  font-family: "Plex Latin";
+  src: url("/fonts/plex-latin-var.woff2") format("woff2");
+  font-weight: 100 700; font-style: normal; font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Plex Latin";
+  src: url("/fonts/plex-latin-ext-var.woff2") format("woff2");
+  font-weight: 100 700; font-style: normal; font-display: swap;
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Plex Latin";
+  src: url("/fonts/plex-cyrillic-var.woff2") format("woff2");
+  font-weight: 100 700; font-style: normal; font-display: swap;
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face { font-family: "Plex Arabic"; src: url("/fonts/plex-arabic-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Plex Arabic"; src: url("/fonts/plex-arabic-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Plex Arabic"; src: url("/fonts/plex-arabic-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+
 /* Atay — design tokens. The skin is swappable: change these values, nothing else. */
 :root {
-  --bg: #FFFCF7;
+  --bg: #FFFFFF;
   --surface: #FFFFFF;
-  --surface-2: #FDF3E7;
-  --ink: #2A1F19;
-  --muted: #7D6E60;
-  --line: #F2E6D6;
-  --brand: #CFB49C;
-  --brand-hi: #DCC6B2;
-  --brand-lo: #C0A088;
-  --brand-ink: #2E1C10;
-  --brand-text: #6B4A32;
+  --surface-2: #FFF4F0;
+  --ink: #1B1A1C;
+  --muted: #6E6A6D;
+  --line: #F1E6E2;
+  --brand: #FFE8EE;
+  --brand-hi: #FFFFFF;
+  --brand-lo: #FFDCE5;
+  --brand-ink: #8A1436;
+  --brand-text: #D62F4A;
   /* Atay Gold: light glossy gold, kept apart from the cream brand ramp */
   --gold-hi: #FBEBC8;
   --gold: #F0D9A4;
   --gold-lo: #DFBE7C;
   --gold-ink: #4A3410;
-  --accent: #E9A85C;
-  --accent-hi: #F8CE8B;
-  --accent-soft: #FDEDD6;
-  --pass-hi: #FFD2C8;
-  --pass: #F4837A;
-  --pass-lo: #DE574E;
-  --pass-ink: #A5281F;
+  --accent: #FF8B7A;
+  --accent-hi: #FFAE9E;
+  --accent-soft: #FFEDE8;
+  --pass-hi: #FFF6F4;
+  --pass: #FFE4E0;
+  --pass-lo: #FFD6D0;
+  --pass-ink: #8A2318;
   --chat-hi: #A9D39C;
   --chat: #6BA46B;
   --chat-lo: #477A4B;
   --chat-ink: #FFFDF6;
-  --heart-hi: #FFD6CE;
-  --heart: #F09A9A;
-  --heart-lo: #DE6E76;
-  --heart-ink: #B5343F;
+  --heart-hi: #FFFFFF;
+  --heart: #FFE8EF;
+  --heart-lo: #FFDCE6;
+  --heart-ink: #8A1436;
   --hello-hi: #B7DCAB;
   --hello: #5F9A63;
   --hello-lo: #477A4B;
@@ -38,18 +64,18 @@
   /* surface gloss: the same light as the buttons, dialled way down for big surfaces */
   --surface-top: color-mix(in srgb, var(--surface) 88%, #FFFFFF);
   --surface-grad: linear-gradient(180deg, var(--surface-top) 0%, color-mix(in srgb, var(--surface) 96%, var(--accent-soft)) 40%, color-mix(in srgb, var(--surface) 83%, var(--accent-soft)) 100%);
-  --surface-rim: inset 0 2px 0 rgba(255, 255, 255, 1), inset 0 1px 1px rgba(255, 255, 255, .9), inset 0 -10px 18px rgba(150, 96, 61, .045);
-  --warm-shadow: 0 14px 30px rgba(150, 96, 61, .13), 0 3px 8px rgba(150, 96, 61, .07);
+  --surface-rim: inset 0 2px 0 rgba(255, 255, 255, 1), inset 0 1px 1px rgba(255, 255, 255, .9), inset 0 -10px 18px rgba(200, 40, 60, .05);
+  --warm-shadow: 0 14px 30px rgba(200, 40, 60, .12), 0 3px 8px rgba(200, 40, 60, .07);
   --bg-grad: linear-gradient(180deg, color-mix(in srgb, var(--bg) 96%, #FFFFFF) 0%, var(--bg) 34%, color-mix(in srgb, var(--bg) 91%, var(--accent-soft)) 100%);
   --sheen: rgba(255, 255, 255, .46);
-  --glow: 0 12px 26px rgba(150, 96, 61, .28), 0 3px 8px rgba(150, 96, 61, .18);
-  --danger: #C0503E;
-  --ok: #4E8C6A;
+  --glow: 0 10px 22px rgba(255, 190, 200, .45), 0 2px 6px rgba(255, 190, 200, .30);
+  --danger: #B3261E;
+  --ok: #2E7D5B;
   --radius: 18px;
   --radius-sm: 12px;
-  --shadow: 0 14px 34px rgba(122, 74, 46, .12);
-  --shadow-sm: 0 3px 10px rgba(122, 74, 46, .07);
-  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --shadow: 0 14px 34px rgba(150, 40, 52, .12);
+  --shadow-sm: 0 3px 10px rgba(150, 40, 52, .08);
+  --font: "Plex Latin", "Plex Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --tab-h: 62px;
 }
 [data-skin="gece"] { --pass-hi:#F6B3AC; --pass:#D57B75; --pass-lo:#A95049; --pass-ink:#2A0E0B; --chat-hi:#9ACB90; --chat:#6FA46E; --chat-lo:#4C7F52; --chat-ink:#0F1A11; --heart-hi:#F3B4AE; --heart:#D2777C; --heart-lo:#A64C55; --heart-ink:#2A0E12; --bg:#171310; --surface:#221B16; --surface-2:#2C231D; --ink:#F6EEE6; --muted:#A9998C; --line:#372C24; --brand:#EBD5BF; --brand-hi:#F7EBDC; --brand-lo:#D3BBA2; --brand-ink:#241A12; --brand-text:#E7D3BF; --gold-hi:#F7EBD2; --gold:#EBD8AC; --gold-lo:#D6BE86; --gold-ink:#2A1E0A; --accent:#D8A46F; --accent-hi:#EFC596; --accent-soft:#3A2C22; --sheen: rgba(255,255,255,.5); --surface-rim: inset 0 2px 0 rgba(255,255,255,.13), inset 0 -10px 18px rgba(0,0,0,.18); --warm-shadow: 0 14px 30px rgba(0,0,0,.5), 0 3px 8px rgba(0,0,0,.3); --glow: 0 12px 26px rgba(0,0,0,.5), 0 3px 8px rgba(0,0,0,.3); }
@@ -66,7 +92,7 @@ p { margin: 0; }
 .muted { color: var(--muted); font-size: 14px; }
 .tiny { font-size: 12.5px; }
 .splash { display: grid; place-items: center; gap: 8px; height: 100vh; }
-.logo { font-size: 40px; font-weight: 800; letter-spacing: -.03em; color: var(--brand-text); }
+.logo { font-size: 40px; font-weight: 700; letter-spacing: -.03em; color: var(--brand-text); }
 
 /* layout */
 .screen { padding: 18px 18px 24px; }
@@ -82,7 +108,7 @@ p { margin: 0; }
 
 /* buttons */
 button { font: inherit; color: inherit; }
-.btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 50px; padding: 0 18px; border: 0; border-radius: 999px; background: linear-gradient(180deg, var(--brand-hi) 0%, var(--brand) 50%, var(--brand-lo) 100%); color: var(--brand-ink); font-weight: 650; font-size: 16px; cursor: pointer; text-shadow: 0 1px 1px rgba(0,0,0,.16); box-shadow: inset 0 2px 0 rgba(255,255,255,.62), inset 0 1px 1px rgba(255,255,255,.4), inset 0 -4px 10px rgba(0,0,0,.16), var(--glow); transition: transform .08s ease, opacity .15s ease, box-shadow .15s ease; }
+.btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 50px; padding: 0 18px; border: 0; border-radius: 999px; background: linear-gradient(180deg, var(--brand-hi) 0%, var(--brand) 50%, var(--brand-lo) 100%); color: var(--brand-ink); font-weight: 650; font-size: 16px; cursor: pointer; text-shadow: none; box-shadow: inset 0 2px 0 rgba(255,255,255,.62), inset 0 1px 1px rgba(255,255,255,.4), inset 0 -4px 10px rgba(0,0,0,.10), var(--glow); transition: transform .08s ease, opacity .15s ease, box-shadow .15s ease; }
 .btn::before { content: ""; position: absolute; left: 3px; right: 3px; top: 2px; height: 54%; background: linear-gradient(180deg, var(--sheen) 0%, rgba(255,255,255,.20) 42%, rgba(255,255,255,.05) 74%, rgba(255,255,255,0) 100%); border-radius: 999px; pointer-events: none; }
 .btn::after { content: ""; position: absolute; left: 8%; right: 8%; bottom: 4px; height: 34%; background: linear-gradient(0deg, rgba(0,0,0,.14), rgba(0,0,0,0)); border-radius: 999px; pointer-events: none; }
 .btn:active { transform: scale(.985); }
@@ -123,10 +149,10 @@ input:focus, textarea:focus, select:focus { outline: 2px solid var(--accent); ou
 /* tab bar: all four tabs carry a glossy colour capsule all the time.
    The open tab is the deeper, more prominent version of the same colour and a heavier label;
    the gloss itself never switches off. Altın's capsule is gold and wraps his own coin art untouched. */
-.tabbar .tab-discover { --t-hi: #F5C48D; --t: #D98F4E; --t-lo: #A75F2C; --t-ink: #FFFDF7; --t-glow: rgba(172, 101, 49, .34); }
+.tabbar .tab-discover { --t-hi: #FFE0D9; --t: #FFC0B3; --t-lo: #FFA192; --t-ink: #7A2116; --t-glow: rgba(255, 161, 146, .34); }
 .tabbar .tab-matches  { --t-hi: #A9D39C; --t: #6BA46B; --t-lo: #43754A; --t-ink: #FFFDF6; --t-glow: rgba(71, 122, 75, .34); }
-.tabbar .tab-coins    { --t-hi: #FCE9B8; --t: #E3B552; --t-lo: #A87A22; --t-ink: #4A2E14; --t-glow: rgba(168, 122, 34, .32); }
-.tabbar .tab-me       { --t-hi: #D6ABC9; --t: #A874A0; --t-lo: #774A72; --t-ink: #FFFDF6; --t-glow: rgba(126, 81, 121, .34); }
+.tabbar .tab-coins    { --t-hi: #FFF6DE; --t: #FFE7BC; --t-lo: #F6D49C; --t-ink: #4A2E14; --t-glow: rgba(246, 212, 156, .40); }
+.tabbar .tab-me       { --t-hi: #FFDEE2; --t: #FFBAC2; --t-lo: #FFA0AC; --t-ink: #7E1330; --t-glow: rgba(255, 160, 172, .34); }
 
 /* closed state: same pill, lighter pastel of its colour, softer depth */
 .tabbar .tab b {
@@ -358,7 +384,7 @@ input:focus, textarea:focus, select:focus { outline: 2px solid var(--accent); ou
    Same brand ramp and the same dark ink on top, so contrast does not move; only the
    light on the surface changes: a brighter cap, a crisp top edge and a deeper base. */
 .btn:not(.secondary):not(.ghost):not(.danger):not(.off) {
-  box-shadow: inset 0 3px 0 rgba(255,255,255,.92), inset 0 1px 2px rgba(255,255,255,.75), inset 0 -6px 12px rgba(0,0,0,.20), var(--glow), 0 2px 6px rgba(150,96,61,.22);
+  box-shadow: inset 0 3px 0 rgba(255,255,255,.92), inset 0 1px 2px rgba(255,255,255,.75), inset 0 -6px 12px rgba(0,0,0,.12), var(--glow), 0 2px 6px rgba(150,96,61,.22);
 }
 .btn:not(.secondary):not(.ghost):not(.danger):not(.off)::before {
   left: 2px; right: 2px; top: 1px; height: 60%;
@@ -366,7 +392,7 @@ input:focus, textarea:focus, select:focus { outline: 2px solid var(--accent); ou
 }
 .btn:not(.secondary):not(.ghost):not(.danger):not(.off)::after {
   left: 6%; right: 6%; bottom: 3px; height: 40%;
-  background: linear-gradient(0deg, rgba(90,50,25,.20), rgba(0,0,0,0));
+  background: linear-gradient(0deg, rgba(90,50,25,.13), rgba(0,0,0,0));
 }
 
 /* The file input itself covers its button: a tap lands on the input, not on a label,
@@ -528,3 +554,409 @@ body { background: var(--bg-grad); background-attachment: fixed; }
     0 5px 10px rgba(122, 74, 46, .09);
 }
 .btn.sm.ghost:active, .btn.sm.secondary:active { transform: translateY(1px); box-shadow: inset 0 2px 5px color-mix(in srgb, #7A4A2E 18%, transparent), 0 1px 2px rgba(122, 74, 46, .10); }
+
+/* ---------- moving between screens: a light pager, no animation library ---------- */
+/* --nav-dir is the direction of travel: +1 left-to-right, -1 right-to-left, so the same
+   keyframes mirror themselves in Arabic without a second set of rules. */
+:root { --nav-dir: 1; }
+[dir="rtl"] { --nav-dir: -1; }
+.stage { position: relative; z-index: 2; min-height: 100%; }
+.nav-old { position: fixed; inset: 0; z-index: 1; overflow: hidden; background: var(--bg); pointer-events: none; }
+@media (min-width: 560px) { .nav-old { left: calc(50% - 260px); right: calc(50% - 260px); } }
+@keyframes navInNext { from { transform: translateX(calc(var(--nav-dir) * 100%)); } to { transform: translateX(0); } }
+@keyframes navInPrev { from { transform: translateX(calc(var(--nav-dir) * -100%)); } to { transform: translateX(0); } }
+@keyframes navInPush { from { transform: translateX(calc(var(--nav-dir) * 34%)); opacity: .6; } to { transform: translateX(0); opacity: 1; } }
+@keyframes navInPop { from { transform: translateX(calc(var(--nav-dir) * -34%)); opacity: .6; } to { transform: translateX(0); opacity: 1; } }
+.stage.nav-next { animation: navInNext .26s cubic-bezier(.2,.72,.28,1) both; }
+.stage.nav-prev { animation: navInPrev .26s cubic-bezier(.2,.72,.28,1) both; }
+.stage.nav-push { animation: navInPush .24s cubic-bezier(.2,.72,.28,1) both; }
+.stage.nav-pop { animation: navInPop .24s cubic-bezier(.2,.72,.28,1) both; }
+@media (prefers-reduced-motion: reduce) {
+  .stage, .stage.nav-next, .stage.nav-prev, .stage.nav-push, .stage.nav-pop { animation: none !important; transition: none !important; }
+}
+
+/* ---------- the way in: a full-bleed photo and one action per screen ----------
+   The hero photo fills the screen; the wordmark sits over the calm top of the frame and the
+   card sits at the bottom over a warm scrim, so white type always has a dark bed under it.
+   Nothing here depends on direction: the foot row and the card mirror on their own when the
+   page is rtl, and only the back arrow is flipped by hand. */
+.auth {
+  position: relative; isolation: isolate; display: grid; grid-template-rows: auto 1fr auto;
+  gap: 12px; min-height: 100vh; min-height: 100dvh;
+  padding: calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 14px);
+  color: #FFF7EC;
+}
+.auth-photo { position: absolute; inset: 0; z-index: -2; display: block; }
+.auth-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 26%; }
+.auth-scrim {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(24,15,10,.62) 0%, rgba(24,15,10,.28) 15%, rgba(24,15,10,0) 33%),
+    linear-gradient(0deg, rgba(24,15,10,.90) 0%, rgba(24,15,10,.72) 18%, rgba(24,15,10,.38) 44%, rgba(24,15,10,.06) 62%, rgba(24,15,10,0) 74%);
+}
+.auth-head { display: grid; gap: 4px; }
+.auth-back {
+  justify-self: start; display: inline-flex; align-items: center; justify-content: center;
+  width: 42px; height: 42px; margin-bottom: 4px; border-radius: 999px;
+  border: 1px solid rgba(255,247,236,.45); background: rgba(24,15,10,.34); color: #FFF7EC;
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); cursor: pointer;
+}
+.auth-back:active { transform: scale(.96); }
+[dir="rtl"] .auth-back svg { transform: scaleX(-1); }
+.auth-brand { display: grid; gap: 3px; }
+.auth-word { font-size: 34px; font-weight: 800; letter-spacing: -.035em; line-height: 1; color: #FFFFFF; text-shadow: 0 2px 14px rgba(30,12,16,.45); }
+.auth-headline { font-size: 31px; font-weight: 700; letter-spacing: -.025em; line-height: 1.12; color: #FFFFFF; text-shadow: 0 2px 16px rgba(30,12,16,.5); text-wrap: balance; }
+.auth-body { display: grid; align-content: end; gap: 12px; }
+.auth-lead { display: grid; gap: 6px; padding: 0 2px; }
+.auth-title { font-size: 27px; color: #FFF7EC; text-shadow: 0 2px 12px rgba(20,12,8,.65); }
+.auth-sub { font-size: 14.5px; color: rgba(255,247,236,.92); text-shadow: 0 1px 8px rgba(20,12,8,.65); }
+.auth-card {
+  display: grid; gap: 12px; padding: 16px; border-radius: 26px; color: var(--ink);
+  border: 1px solid rgba(255,255,255,.7);
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.97) 0%, rgba(255,255,255,.93) 46%, rgba(255,248,246,.95) 100%);
+  backdrop-filter: blur(16px) saturate(1.06); -webkit-backdrop-filter: blur(16px) saturate(1.06);
+  box-shadow:
+    0 20px 44px rgba(60,12,24,.30),
+    0 2px 6px rgba(60,12,24,.14),
+    inset 0 2px 0 rgba(255,255,255,1),
+    inset 0 -12px 20px rgba(222,53,80,.05);
+}
+.auth-card .row { gap: 8px; }
+.auth-card .pill { display: inline-flex; align-items: center; min-height: 50px; padding: 0 16px; border-radius: 999px; font-weight: 650; color: var(--ink); background: #FFFFFF; border: 1px solid var(--line); box-shadow: inset 0 1px 0 #FFFFFF, 0 1px 2px rgba(150,40,52,.06); }
+.auth-card input { border-radius: 999px; padding-inline: 18px; }
+[dir="rtl"] .auth-card input[dir="ltr"] { text-align: left; }
+.auth-card input.auth-code { text-align: center; letter-spacing: .35em; }
+.auth-code { letter-spacing: .35em; font-size: 22px; text-align: center; padding-inline: 14px; }
+.auth-legal { font-size: 11.5px; line-height: 1.45; color: var(--muted); text-align: center; text-wrap: balance; }
+.auth-link {
+  justify-self: center; padding: 6px 4px; border: 0; background: none; cursor: pointer;
+  font: inherit; font-size: 14px; font-weight: 600; color: var(--brand-text);
+  text-decoration: underline; text-underline-offset: 3px;
+}
+.auth-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 12.5px; color: rgba(255,247,236,.9); }
+.auth-18 { display: inline-flex; align-items: center; gap: 7px; text-shadow: 0 1px 6px rgba(20,12,8,.65); }
+.auth-18 .badge18 { color: #FFF7EC; }
+.auth-lang {
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px;
+  border: 1px solid rgba(255,247,236,.45); background: rgba(24,15,10,.36); color: #FFF7EC;
+  font: inherit; font-size: 12.5px; font-weight: 650; letter-spacing: .04em; cursor: pointer;
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.auth-lang:active { transform: scale(.97); }
+[dir="rtl"] .auth-head, [dir="rtl"] .auth-lead { text-align: right; }
+[dir="rtl"] .auth-foot { flex-direction: row-reverse; }
+@media (prefers-reduced-motion: no-preference) {
+  .auth-brand { animation: authRise .4s cubic-bezier(.2,.72,.28,1) both; }
+  .auth-body { animation: authRise .44s cubic-bezier(.2,.72,.28,1) .04s both; }
+  .auth-foot { animation: authFade .4s ease .08s both; }
+}
+@keyframes authRise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes authFade { from { opacity: 0; } to { opacity: 1; } }
+
+
+/* ---------- the way in, in the coral skin ----------
+   The entry screens carry the brand on one element only: the single action. Everything
+   around it is glossy white over the photo, so the button is the thing the eye lands on. */
+.auth-card .btn:not(.secondary):not(.ghost) {
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--brand) 50%, var(--brand-lo) 100%);
+  color: var(--brand-ink);
+  text-shadow: none;
+  box-shadow:
+    inset 0 2px 0 rgba(255,255,255,.42),
+    inset 0 -5px 12px rgba(120,10,30,.28),
+    0 12px 26px rgba(222,53,80,.32),
+    0 2px 6px rgba(222,53,80,.22);
+}
+.auth-card .btn:not(.secondary):not(.ghost)::before {
+  left: 3px; right: 3px; top: 2px; height: 52%;
+  background: linear-gradient(180deg, rgba(255,255,255,.42) 0%, rgba(255,255,255,.16) 45%, rgba(255,255,255,0) 100%);
+}
+.auth-link { color: var(--brand-text); }
+
+/* ---------- soft pink controls (his correction, 21 Dec evening) ----------
+   Every button and button-like surface that used to be cream / milky off-white is now a
+   light pink with the same gloss as the primary. The primary action keeps the deep coral
+   ramp so the hierarchy is unchanged; white stays where it is a background (page, cards,
+   sheets, tab bar, incoming bubbles). */
+:root {
+  --soft-top: #FFFFFF;
+  --soft-hi: #FFFAFB;
+  --soft: #FFF7F9;
+  --soft-lo: #FFF1F4;
+  --soft-line: #FFE9EE;
+  --soft-ink: #8E1F3A;
+  --soft-grad: linear-gradient(180deg, var(--soft-top) 0%, var(--soft-hi) 46%, var(--soft-lo) 100%);
+  --soft-rim: inset 0 2px 0 rgba(255, 255, 255, .95), inset 0 -3px 8px rgba(222, 53, 80, .10);
+  --soft-glow: 0 6px 14px rgba(222, 53, 80, .14), 0 2px 4px rgba(222, 53, 80, .10);
+}
+[data-theme="gece"], [data-skin="gece"] {
+  --soft-top: #3B2429;
+  --soft-hi: #4A2A31;
+  --soft: #54303A;
+  --soft-lo: #5C3641;
+  --soft-line: #6A3D4A;
+  --soft-ink: #FFD3DD;
+  --soft-grad: linear-gradient(180deg, var(--soft-top) 0%, var(--soft-hi) 46%, var(--soft-lo) 100%);
+  --soft-rim: inset 0 2px 0 rgba(255, 255, 255, .10), inset 0 -3px 8px rgba(0, 0, 0, .22);
+  --soft-glow: 0 6px 14px rgba(0, 0, 0, .34), 0 2px 4px rgba(0, 0, 0, .22);
+}
+
+/* secondary and ghost buttons: light pink face, glossy cap, same bevel */
+.btn.secondary, .btn.ghost, .btn.sm.ghost, .btn.sm.secondary {
+  background: var(--soft-grad);
+  color: var(--ink);
+  border: 1px solid var(--soft-line);
+  text-shadow: none;
+  box-shadow: var(--soft-rim), var(--soft-glow);
+}
+.btn.secondary::before, .btn.ghost::before {
+  content: ""; display: block; position: absolute; left: 3px; right: 3px; top: 2px; height: 52%;
+  border-radius: 999px; pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .92) 0%, rgba(255, 255, 255, .40) 46%, rgba(255, 255, 255, 0) 100%);
+}
+.btn.ghost::after { display: none; }
+.btn.secondary:active, .btn.ghost:active {
+  box-shadow: inset 0 3px 7px rgba(222, 53, 80, .16), 0 1px 3px rgba(222, 53, 80, .10);
+}
+
+/* a toggled-off key stays legible but reads as pushed in, not as a live pink action */
+.btn.sm.off {
+  color: var(--soft-ink);
+  border: 1px solid color-mix(in srgb, var(--soft-line) 70%, #C9A7B2);
+  background: linear-gradient(180deg, #FBEDF0 0%, #F6E2E8 58%, #F1DAE2 100%);
+  box-shadow: inset 0 4px 8px rgba(222, 53, 80, .14), inset 0 1px 2px rgba(222, 53, 80, .12), inset 0 -1px 0 rgba(255, 255, 255, .75);
+}
+
+/* pills, chips, icon buttons, tiles: the same light pink, gloss included */
+.pill, .pack, .gift, .chat-bar .gift-btn, .map-pin, .icon-btn:not(.b):not(.g), .item {
+  background: var(--soft-grad);
+  border-color: var(--soft-line);
+  box-shadow: var(--soft-rim), var(--soft-glow);
+}
+.pill, .pack, .gift, .chat-bar .gift-btn { color: var(--ink); }
+.map-pin, .icon-btn:not(.b):not(.g) { color: var(--brand-text); }
+.item { color: var(--ink); }
+.item .body .preview { color: var(--muted); }
+.pill::before, .pack::before, .gift::before, .chat-bar .gift-btn::before {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .88) 0%, rgba(255, 255, 255, .34) 46%, rgba(255, 255, 255, 0) 100%);
+}
+.pill[aria-pressed="true"] {
+  background: linear-gradient(180deg, var(--brand-hi) 0%, var(--brand) 56%, var(--brand-lo) 100%);
+  border-color: var(--brand-lo);
+  color: var(--brand-ink);
+}
+.pill[aria-pressed="true"]::before {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .55), rgba(255, 255, 255, .12) 55%, rgba(255, 255, 255, 0));
+}
+/* the phone-prefix chip on the auth card follows the same rule */
+.auth-card .pill {
+  background: var(--soft-grad);
+  border: 1px solid var(--soft-line);
+  color: var(--ink);
+  box-shadow: var(--soft-rim), var(--soft-glow);
+}
+/* gold stays gold: the coin chip and the coin price tag are the Gold identity */
+.coin-chip, .price-g, .btn.sm.gold, .gift.gold { background: linear-gradient(180deg, var(--gold-hi), var(--gold) 60%, var(--gold-lo)); }
+
+/* ---------- brand lockup (his wordmark, 21 Dec) ----------
+   The gradient lockup sits on white and on the auth photo; the plain word stays in
+   sentences and legal lines. Sizes are set by height so the aspect ratio never drifts. */
+.wordmark { display: block; height: 26px; width: auto; }
+.splash .wordmark, .splash-mark { height: 46px; margin: 0 auto; }
+.auth-brand .wordmark, .auth-mark {
+  height: 33px;
+  filter: drop-shadow(0 2px 10px rgba(28, 8, 14, .40));
+}
+[dir="rtl"] .auth-brand { margin-inline-start: auto; margin-inline-end: 0; }
+
+/* ---------- discover: one card, one row of actions (his Tinder-feel brief, 21 Dec) ----------
+   The card owns the screen, the chrome steps back to a small wordmark and a refresh, and the
+   four actions sit in one row with the like clearly the heaviest. Nothing is copied from
+   Tinder: our coral/pink, our wordmark, our café line. */
+.deck-top { padding-bottom: 4px; }
+.deck-top .top-mark { height: 22px; }
+.deck { height: clamp(300px, calc(100vh - 330px), 600px); margin-top: 2px; }
+.swipe-card { border-radius: 28px; border: 0; box-shadow: 0 20px 44px rgba(150, 40, 52, .16), 0 3px 10px rgba(150, 40, 52, .10); }
+.swipe-card .info { padding: 20px 20px 22px; }
+.swipe-card .info h2 { font-size: 30px; font-weight: 700; letter-spacing: -.02em; line-height: 1.06; }
+.swipe-card .info .dist { margin: 8px 0 6px; font-size: 12.5px; background: rgba(255, 255, 255, .20); backdrop-filter: blur(2px); }
+.swipe-card .info .bio { font-size: 15px; max-height: 1.5em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.swipe-card .info .pill-row { margin-top: 12px !important; }
+.swipe-card .info .pill-row .pill {
+  background: rgba(255, 255, 255, .16) !important; border-color: rgba(255, 255, 255, .22) !important;
+  color: #fff !important; font-size: 12px !important; padding: 4px 10px !important;
+  box-shadow: none; backdrop-filter: blur(2px);
+}
+.deck-actions { gap: 14px; align-items: center; margin-top: 16px; }
+.deck-actions button { border: 0; }
+.deck-actions .no { width: 58px; height: 58px; }
+.deck-actions .hello { width: 62px; height: 62px; }
+.deck-actions .yes {
+  width: 76px; height: 76px;
+  background: linear-gradient(180deg, var(--brand-hi) 0%, var(--brand) 46%, var(--brand-lo) 100%);
+  border-color: transparent;
+  color: var(--brand-ink);
+  box-shadow: inset 0 4px 0 rgba(255, 255, 255, .75), inset 0 1px 2px rgba(255, 255, 255, .55), inset 0 -8px 16px rgba(200, 40, 60, .18), 0 18px 34px rgba(251, 122, 140, .42), 0 4px 10px rgba(251, 122, 140, .28);
+}
+.deck-actions .yes::before { height: 52%; }
+.deck-actions .yes svg { stroke-width: 2.4; filter: drop-shadow(0 1px 2px rgba(120, 30, 40, .30)); }
+/* the swipe stamps follow the same language as the buttons: coral for a like, neutral for a pass */
+.swipe-card .badge.like {
+  background: linear-gradient(180deg, var(--brand-hi) 0%, var(--brand) 50%, var(--brand-lo) 100%);
+  color: var(--brand-ink);
+  box-shadow: 0 8px 18px rgba(251, 122, 140, .40), inset 0 1px 0 rgba(255, 255, 255, .55);
+}
+.swipe-card .badge.nope {
+  background: linear-gradient(180deg, #E9E7EC 0%, #CFCBD6 100%);
+  color: #4A4750;
+  box-shadow: 0 8px 18px rgba(74, 71, 80, .18), inset 0 1px 0 rgba(255, 255, 255, .8);
+}
+[dir="rtl"] .swipe-card .badge { left: auto; right: 16px; }
+/* in Arabic the card mirrors, but the action row keeps the like under the right thumb:
+   the same physical order for every language, so muscle memory carries across */
+[dir="rtl"] .deck-actions { flex-direction: row-reverse; }
+
+/* the small keys on Profil (Dil, Dokunma sesleri, Arama isteği al, Bildirimler, Kartta göster)
+   were the last cream surfaces. They are now the same pale pink as every other control. */
+.btn.sm:not(.ghost):not(.off):not(.danger):not(.secondary) {
+  color: var(--brand-ink);
+  border: 1px solid var(--soft-line);
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--soft-hi) 46%, var(--soft-lo) 100%);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, .96),
+    inset 0 1px 1px rgba(255, 255, 255, .75),
+    inset 0 -3px 0 rgba(255, 147, 164, .18),
+    inset 0 -10px 14px rgba(255, 147, 164, .10),
+    0 3px 0 var(--soft-line),
+    0 6px 14px rgba(255, 147, 164, .18);
+}
+.btn.sm:not(.ghost):not(.off):not(.danger):not(.secondary):active {
+  box-shadow: inset 0 3px 7px rgba(255, 147, 164, .22), 0 1px 2px rgba(255, 147, 164, .16);
+}
+.btn.sm.off {
+  color: color-mix(in srgb, var(--brand-ink) 70%, #A99AA0);
+  border: 1px solid var(--soft-line);
+  background: linear-gradient(180deg, #FDF3F5 0%, #F8E9ED 58%, #F3E1E6 100%);
+  box-shadow: inset 0 4px 8px rgba(255, 147, 164, .16), inset 0 1px 2px rgba(255, 147, 164, .14), inset 0 -1px 0 rgba(255, 255, 255, .8);
+}
+
+/* ---------- the palest pink (his last call: "أعلى درجة خفة") ----------
+   The face is almost white with a pink cast. The gloss is a highlight band across the cap and a
+   bright rim, not a saturated gradient; the label is dark rose, so contrast is now 9:1 or better
+   instead of the 3:1 white on pink. A button still reads as a button because of the rim, the
+   soft shadow under it and the highlight, not because of colour weight. */
+.btn, .btn.secondary, .btn.ghost, .icon-btn.b, .chat-bar .send,
+.pill[aria-pressed="true"], .bubble.me, .deck-actions .yes {
+  border: 1px solid var(--soft-line);
+}
+.btn::before, .btn.secondary::before, .btn.ghost::before {
+  height: 50%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, .55) 52%, rgba(255, 255, 255, 0) 100%);
+}
+.btn, .deck-actions .yes, .icon-btn.b, .chat-bar .send {
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 1),
+    inset 0 1px 2px rgba(255, 255, 255, .9),
+    inset 0 -4px 10px rgba(255, 176, 190, .18),
+    0 6px 14px rgba(255, 176, 190, .28),
+    0 2px 5px rgba(255, 176, 190, .18);
+}
+.deck-actions .yes {
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--brand) 46%, var(--brand-lo) 100%);
+  box-shadow:
+    inset 0 3px 0 rgba(255, 255, 255, 1),
+    inset 0 -8px 16px rgba(255, 160, 178, .22),
+    0 14px 28px rgba(255, 176, 190, .40),
+    0 3px 9px rgba(255, 176, 190, .26);
+}
+.deck-actions .no {
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--pass) 46%, var(--pass-lo) 100%);
+  box-shadow:
+    inset 0 3px 0 rgba(255, 255, 255, 1),
+    inset 0 -8px 16px rgba(255, 150, 140, .18),
+    0 14px 28px rgba(255, 170, 162, .34),
+    0 3px 9px rgba(255, 170, 162, .22);
+}
+.pill[aria-pressed="true"], .bubble.me {
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--brand) 56%, var(--brand-lo) 100%);
+}
+.badge.like, .swipe-card .badge.like { box-shadow: 0 6px 14px rgba(255, 176, 190, .40), inset 0 1px 0 rgba(255, 255, 255, .9); }
+.swipe-card .badge.nope { background: linear-gradient(180deg, #FFFFFF 0%, var(--pass) 100%); color: var(--pass-ink); box-shadow: 0 6px 14px rgba(255, 170, 162, .30), inset 0 1px 0 rgba(255, 255, 255, .9); }
+
+/* ---------- the like key gets a wetter shine (his last note) ----------
+   Only this button changes: a taller, brighter highlight cap, a specular streak across the
+   upper left, a soft reflected bounce under the glyph and a crisper rim. Same size, same
+   colour, same position. X, hello, the gold pill and the tab bar are untouched. */
+.deck-actions .yes {
+  box-shadow:
+    inset 0 4px 0 rgba(255, 255, 255, 1),
+    inset 0 2px 3px rgba(255, 255, 255, 1),
+    inset 0 -10px 18px rgba(255, 150, 172, .26),
+    inset 0 1px 0 rgba(255, 255, 255, .9),
+    0 16px 30px rgba(255, 176, 190, .46),
+    0 4px 10px rgba(255, 176, 190, .30);
+}
+.deck-actions .yes::before {
+  height: 62%;
+  background:
+    radial-gradient(60% 120% at 26% 0%, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 70%),
+    linear-gradient(180deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, .92) 22%, rgba(255, 255, 255, .38) 58%, rgba(255, 255, 255, 0) 100%);
+}
+.deck-actions .yes::after {
+  content: ""; position: absolute; left: 10%; right: 10%; bottom: 6%; height: 34%; border-radius: 999px;
+  background: linear-gradient(0deg, rgba(255, 214, 224, .75) 0%, rgba(255, 255, 255, 0) 100%);
+  pointer-events: none;
+}
+.deck-actions .yes svg { filter: drop-shadow(0 1px 2px rgba(255, 255, 255, .65)) drop-shadow(0 1px 1px rgba(120, 30, 40, .22)); }
+
+/* ---------- the profile screen takes the same gloss as the like key ----------
+   The identity card, the settings cards and their rows, the edit button, the logout button and
+   the small keys all get the wet treatment: a bright cap, a specular hot spot in the upper left
+   and a bounce of light along the bottom edge. The pale pink fill does not move, and nothing
+   outside .profile-screen is touched. */
+.profile-screen .card {
+  position: relative; overflow: hidden;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 1), inset 0 -12px 22px rgba(255, 190, 202, .10), 0 10px 24px rgba(255, 176, 190, .22), 0 2px 6px rgba(255, 176, 190, .14);
+}
+.profile-screen .card::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 46%; pointer-events: none;
+  background:
+    radial-gradient(70% 130% at 18% -10%, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 72%),
+    linear-gradient(180deg, rgba(255, 255, 255, .95) 0%, rgba(255, 255, 255, .40) 55%, rgba(255, 255, 255, 0) 100%);
+}
+.profile-screen .card > * { position: relative; z-index: 1; }
+.profile-screen .kv {
+  position: relative;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .95);
+}
+.profile-screen .btn.secondary, .profile-screen .btn.ghost {
+  position: relative; overflow: hidden;
+  box-shadow:
+    inset 0 4px 0 rgba(255, 255, 255, 1),
+    inset 0 2px 3px rgba(255, 255, 255, 1),
+    inset 0 -10px 18px rgba(255, 150, 172, .18),
+    0 12px 24px rgba(255, 176, 190, .34),
+    0 3px 8px rgba(255, 176, 190, .22);
+}
+.profile-screen .btn.secondary::before, .profile-screen .btn.ghost::before {
+  content: ""; display: block; position: absolute; left: 3px; right: 3px; top: 2px; height: 62%;
+  border-radius: 999px; pointer-events: none;
+  background:
+    radial-gradient(60% 120% at 26% 0%, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 70%),
+    linear-gradient(180deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, .9) 24%, rgba(255, 255, 255, .34) 60%, rgba(255, 255, 255, 0) 100%);
+}
+.profile-screen .btn.secondary::after, .profile-screen .btn.ghost::after {
+  content: ""; position: absolute; left: 10%; right: 10%; bottom: 6%; height: 34%; border-radius: 999px;
+  background: linear-gradient(0deg, rgba(255, 214, 224, .7) 0%, rgba(255, 255, 255, 0) 100%);
+  pointer-events: none;
+}
+.profile-screen .btn.secondary > *, .profile-screen .btn.ghost > * { position: relative; z-index: 1; }
+.profile-screen .btn.sm:not(.off) {
+  box-shadow:
+    inset 0 3px 0 rgba(255, 255, 255, 1),
+    inset 0 2px 3px rgba(255, 255, 255, 1),
+    inset 0 -8px 14px rgba(255, 150, 172, .16),
+    0 6px 14px rgba(255, 176, 190, .28),
+    0 2px 5px rgba(255, 176, 190, .18);
+}

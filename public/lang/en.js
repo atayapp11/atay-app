@@ -110,7 +110,6 @@ export default {
   "Arama sırasında şikayet": "Report during a call",
   "Şikayet alındı, arama kapatıldı.": "Report received, the call was closed.",
   "yükleniyor…": "loading…",
-  "Kahve bahane, tanışmak esas. Telefonunla giriş yap.": "Coffee is the excuse, meeting is the point. Sign in with your phone.",
   "Telefon numarası": "Phone number",
   "Kod gönder": "Send code",
   "Kullanım Koşulları": "Terms of Use",
@@ -458,4 +457,7 @@ export default {
   "Hesabın silindi.": "Your account was deleted.",
   "Doğrulama reddedildi": "Verification was rejected",
   "altın/dk": "coins/min",
+  "Ekranda başlar, masada biter.": "Starts on screen, ends at the table.",
+  "Devam ederek Kullanım Koşulları ve Gizlilik Politikası'nı kabul edersin.": "By continuing you accept the Terms of Use and the Privacy Policy.",
+  "18 yaş ve üzeri": "18 and over",
 };

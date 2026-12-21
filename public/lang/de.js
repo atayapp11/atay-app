@@ -110,7 +110,6 @@ export default {
   "Arama sırasında şikayet": "Meldung während eines Anrufs",
   "Şikayet alındı, arama kapatıldı.": "Meldung erhalten, der Anruf wurde beendet.",
   "yükleniyor…": "lädt…",
-  "Kahve bahane, tanışmak esas. Telefonunla giriş yap.": "Kaffee ist der Vorwand, das Kennenlernen der Punkt. Melde dich mit dem Handy an.",
   "Telefon numarası": "Telefonnummer",
   "Kod gönder": "Code senden",
   "Kullanım Koşulları": "Nutzungsbedingungen",
@@ -458,4 +457,7 @@ export default {
   "Hesabın silindi.": "Dein Konto wurde gelöscht.",
   "Doğrulama reddedildi": "Die Verifizierung wurde abgelehnt",
   "altın/dk": "Münzen/Min.",
+  "Ekranda başlar, masada biter.": "Beginnt am Bildschirm, endet am Tisch.",
+  "Devam ederek Kullanım Koşulları ve Gizlilik Politikası'nı kabul edersin.": "Mit dem Fortfahren akzeptierst du die Nutzungsbedingungen und die Datenschutzerklärung.",
+  "18 yaş ve üzeri": "Ab 18 Jahren",
 };

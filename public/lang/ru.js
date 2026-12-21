@@ -110,7 +110,6 @@ export default {
   "Arama sırasında şikayet": "Жалоба во время звонка",
   "Şikayet alındı, arama kapatıldı.": "Жалоба получена, звонок закрыт.",
   "yükleniyor…": "загрузка…",
-  "Kahve bahane, tanışmak esas. Telefonunla giriş yap.": "Кофе; повод, знакомство; цель. Войдите по телефону.",
   "Telefon numarası": "Номер телефона",
   "Kod gönder": "Отправить код",
   "Kullanım Koşulları": "Условия использования",
@@ -458,4 +457,7 @@ export default {
   "Hesabın silindi.": "Ваш аккаунт удалён.",
   "Doğrulama reddedildi": "Проверку отклонили",
   "altın/dk": "монет/мин",
+  "Ekranda başlar, masada biter.": "Начинается на экране, заканчивается за столом.",
+  "Devam ederek Kullanım Koşulları ve Gizlilik Politikası'nı kabul edersin.": "Продолжая, вы принимаете Условия использования и Политику конфиденциальности.",
+  "18 yaş ve üzeri": "18 лет и старше",
 };

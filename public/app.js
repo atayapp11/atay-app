@@ -74,6 +74,7 @@ const ICON = {
   check: '<path d="M5 12.7l4.4 4.3L19 7.3"/>',
   star: '<path d="M12 3.6l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.8l5.9-.8z"/>',
   dots: '<circle cx="6" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="18" cy="12" r="1.5" fill="currentColor" stroke="none"/>',
+  globe: '<circle cx="12" cy="12" r="8.6"/><path d="M3.6 12h16.8"/><path d="M12 3.4c2.4 2.3 3.6 5.3 3.6 8.6s-1.2 6.3-3.6 8.6c-2.4-2.3-3.6-5.3-3.6-8.6s1.2-6.3 3.6-8.6z"/>',
 };
 
 // One coin everywhere: the user's own gold star coin art (public/icons/coin-star-96.png).
@@ -196,6 +197,11 @@ document.addEventListener('submit', (e) => {
 // In-app badges always work. System notifications use the Notification API where the browser
 // has it (Android Chrome, desktop Chrome/Firefox/Safari). iOS Safari does not implement it, so
 // there the badge is the whole story until the app is opened from the Home Screen with web push.
+// The brand lockup: "Atay" with the heart counter, the wordmark he sent.
+// Gradient version on white and on photos; the white version is for a dark or busy ground.
+const wordmark = (cls = '') =>
+  `<img class="wordmark${cls ? ' ' + cls : ''}" src="/icons/wordmark.png" alt="Atay" width="590" height="247" decoding="async">`;
+
 const BASE_TITLE = typeof document !== 'undefined' ? document.title : 'Atay';
 const NOTIFY_KEY = 'atay_notify';
 const notifySupported = () => typeof Notification !== 'undefined';
@@ -328,12 +334,109 @@ function tabbar() {
     </button>`).join('')}</nav>`;
 }
 
+// ---------- moving between screens ----------
+// The tab order decides which way a tab change slides; the same rule mirrors itself in Arabic
+// through --nav-dir, so nothing here needs to know about right-to-left.
+const TAB_ORDER = ['discover', 'matches', 'coins', 'me'];
+const reducedMotion = () => !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+let navAnim = null, navLast = null, navStart = 0, navView = null;
+
+function navKind(from, to) {
+  if (!from || from === to || reducedMotion()) return null;
+  const fi = TAB_ORDER.indexOf(from), ti = TAB_ORDER.indexOf(to);
+  if (fi >= 0 && ti >= 0) return ti > fi ? 'next' : 'prev';
+  const hist = S.hist || [];
+  if (hist[hist.length - 2] === to || (ti >= 0 && fi < 0)) return 'pop';
+  return 'push';
+}
+
+function beginNav(name) {
+  const from = S.view && S.view.name;
+  navAnim = navKind(from, name);
+  if (navAnim) { navLast = navAnim; navStart = Date.now(); navView = name; }
+  S.hist = (S.hist || []).concat(name);
+  if (navAnim === 'pop') { const i = S.hist.lastIndexOf(name); if (i >= 0) S.hist = S.hist.slice(0, i + 1); }
+  if (S.hist.length > 24) S.hist = S.hist.slice(-24);
+}
+
+function stepTab(delta) {
+  const i = TAB_ORDER.indexOf(S.view && S.view.name);
+  if (i < 0) return;
+  const j = Math.max(0, Math.min(TAB_ORDER.length - 1, i + delta));
+  if (j !== i) go(TAB_ORDER[j]);
+}
+
+// A short horizontal drag on a tab screen turns the page, the way the deck already swipes.
+// It never starts on the deck, in a sheet, in a text field or on the call screen, and it is off
+// entirely when the phone asks for reduced motion.
+function installSwipe() {
+  let sx = 0, sy = 0, t0 = 0, tracking = false, dragging = false, dx = 0;
+  const stageEl = () => $app.querySelector('.stage');
+  const blocked = (el) => !!(el && el.closest && el.closest('input, textarea, select, .deck, [data-card], .sheet, .chat-bar, .call'));
+  const reset = (el) => {
+    if (!el) return;
+    el.style.transition = 'transform .18s ease';
+    el.style.transform = '';
+    setTimeout(() => { try { el.style.transition = ''; } catch {} }, 220);
+  };
+  $app.addEventListener('touchstart', (e) => {
+    if (e.touches.length !== 1 || $sheet.innerHTML || reducedMotion()) return;
+    if (TAB_ORDER.indexOf(S.view && S.view.name) < 0) return;
+    if (blocked(e.target)) return;
+    sx = e.touches[0].clientX; sy = e.touches[0].clientY; t0 = Date.now();
+    tracking = true; dragging = false; dx = 0;
+  }, { passive: true });
+  $app.addEventListener('touchmove', (e) => {
+    if (!tracking) return;
+    dx = e.touches[0].clientX - sx;
+    const dy = e.touches[0].clientY - sy;
+    if (!dragging) {
+      if (Math.abs(dx) > 16 && Math.abs(dx) > Math.abs(dy) * 1.5) dragging = true;
+      else if (Math.abs(dy) > 12) { tracking = false; return; }
+      else return;
+    }
+    const el = stageEl();
+    if (!el) return;
+    el.style.transition = 'none';
+    el.style.transform = `translateX(${dx * 0.32}px)`;
+  }, { passive: true });
+  const finish = () => {
+    if (!tracking) return;
+    tracking = false;
+    const el = stageEl();
+    const moved = dragging; dragging = false;
+    reset(el);
+    if (moved && Math.abs(dx) > 64 && Date.now() - t0 < 700) {
+      const rtl = document.documentElement.dir === 'rtl';
+      stepTab((dx < 0 ? 1 : -1) * (rtl ? -1 : 1));
+    }
+    dx = 0;
+  };
+  $app.addEventListener('touchend', finish, { passive: true });
+  $app.addEventListener('touchcancel', finish, { passive: true });
+}
+
 function render() {
   const v = S.view.name;
   const shell = ['discover', 'matches', 'coins', 'me'].includes(v);
   const body = (views[v] || views.boot)();
+  const anim = navAnim; navAnim = null;
+  // a screen that loads its data renders twice; the second pass carries on with the same slide
+  const elapsed = Date.now() - navStart;
+  const resume = !anim && navView === v && elapsed < 300 ? navLast : null;
+  const cls = anim || resume;
+  const prevStage = $app.querySelector('.stage');
+  const prevBody = prevStage ? prevStage.innerHTML : '';
   $app.className = 'app' + (shell ? '' : ' no-tabs');
-  $app.innerHTML = body + (shell ? tabbar() : '');
+  $app.innerHTML = `<div class="stage${cls ? ' nav-' + cls : ''}"${resume ? ` style="animation-delay:-${elapsed}ms"` : ''}>${body}</div>` + (shell ? tabbar() : '');
+  // the screen being left stays underneath for one beat, so the new one slides over it
+  if (cls && prevBody && prevBody !== body) {
+    const layer = document.createElement('div');
+    layer.className = 'nav-old';
+    layer.innerHTML = prevBody;
+    $app.appendChild(layer);
+    setTimeout(() => layer.remove(), 320);
+  }
   // the tab title follows the unread count on every screen, chat included
   updateTitle(S.matches.reduce((n, m) => n + (m.unread || 0), 0));
   if (views[v]?.mount) views[v].mount();
@@ -343,6 +446,7 @@ function render() {
 window.__atayRerender = () => { if ($app) render(); };
 
 function go(name, params = {}) {
+  beginNav(name);
   S.view = { name, ...params };
   closeSheet();
   render();
@@ -353,27 +457,55 @@ actions.go = (el) => go(el.dataset.view);
 // ---------- views ----------
 const views = {};
 
-views.boot = () => `<div class="splash"><div class="logo">Atay</div><div class="muted">yükleniyor…</div></div>`;
+views.boot = () => `<div class="splash">${wordmark('splash-mark')}<div class="muted">yükleniyor…</div></div>`;
+
+// --- the way in: one photo, one action per screen -------------------------
+// The photo is the one the user picked on Pexels (4698210). It fills the screen, the wordmark
+// sits over the calm top of the frame, and all three screens keep the same foot: the 18+ line
+// and the language chip never move while the person goes phone -> code -> consent.
+const authPhoto = (kind) => `
+  <picture class="auth-photo" aria-hidden="true">
+    <source type="image/webp" srcset="/auth/${kind}-1440.webp" />
+    <img src="/auth/${kind}-1440.jpg" alt="" decoding="async" fetchpriority="high" />
+  </picture>`;
+
+const authShell = (o = {}) => `
+  <div class="auth">
+    ${authPhoto(o.photo || 'hero')}
+    <div class="auth-scrim" aria-hidden="true"></div>
+    <header class="auth-head">
+      ${o.back ? `<button class="auth-back" data-act="go" data-view="${esc(o.back)}" aria-label="Geri">${ico('back', 18)}</button>` : ''}
+      <div class="auth-brand">
+        ${wordmark('auth-mark')}
+      </div>
+    </header>
+    <div class="auth-body">
+      ${o.headline ? `<p class="auth-headline">${o.headline}</p>` : ''}
+      ${o.title ? `<div class="auth-lead"><h1 class="auth-title">${o.title}</h1><p class="auth-sub">${o.sub || ''}</p></div>` : ''}
+      ${o.body || ''}
+    </div>
+    <footer class="auth-foot">
+      <span class="auth-18"><span class="badge18" dir="ltr">18+</span> 18 yaş ve üzeri</span>
+      <button class="auth-lang" data-act="openLang">${ico('globe', 15)}<span>${esc(langShort())}</span></button>
+    </footer>
+  </div>`;
 
 // --- auth: phone ---
-views.auth = () => `
-  <div class="screen stack-lg" style="padding-top:34px">
-    <div class="stack" style="gap:6px">
-      <div class="logo" style="font-size:34px">Atay</div>
-      <p class="muted">Kahve bahane, tanışmak esas. Telefonunla giriş yap.</p>
-    </div>
-    <form class="stack" data-form="phone">
+views.auth = () => authShell({
+  headline: 'Ekranda başlar, masada biter.',
+  body: `
+    <form class="auth-card" data-form="phone">
       <div class="field">
         <label for="phone">Telefon numarası</label>
         <div class="row">
-          <span class="pill" style="pointer-events:none">+90</span>
-          <input id="phone" name="phone" inputmode="numeric" autocomplete="tel-national" placeholder="5xx xxx xx xx" required />
+          <span class="pill" dir="ltr" style="pointer-events:none">+90</span>
+          <input id="phone" name="phone" dir="ltr" inputmode="numeric" autocomplete="tel-national" placeholder="5xx xxx xx xx" required />
         </div>
       </div>
       <button class="btn" type="submit">Kod gönder</button>
-      <p class="tiny muted">Devam ederek <b>Kullanım Koşulları</b> ve <b>Gizlilik Politikası</b>'nı okuyacağını kabul edersin. Atay 18 yaş ve üzeri içindir.</p>
-    </form>
-  </div>`;
+      <p class="auth-legal">Devam ederek Kullanım Koşulları ve Gizlilik Politikası'nı kabul edersin.</p>
+    </form>`,
+});
 
 actions['form:phone'] = async (form) => {
   const phone = form.phone.value.replace(/\D/g, '');
@@ -387,22 +519,21 @@ actions['form:phone'] = async (form) => {
 };
 
 // --- auth: code ---
-views.code = () => `
-  <div class="screen stack-lg" style="padding-top:34px">
-    <div class="stack" style="gap:6px">
-      <button class="btn ghost sm" data-act="go" data-view="auth" style="width:auto">${ico('back', 16)} Geri</button>
-      <h1>Kodu gir</h1>
-      <p class="muted">${esc(S.pendingPhone || '')} numarasına 6 haneli kod gönderdik.</p>
-    </div>
-    <form class="stack" data-form="code">
+views.code = () => authShell({
+  photo: 'detail',
+  back: 'auth',
+  title: 'Kodu gir',
+  sub: `\u2066${esc(S.pendingPhone || '')}\u2069 numarasına 6 haneli kod gönderdik.`,
+  body: `
+    <form class="auth-card" data-form="code">
       <div class="field">
         <label for="code">Doğrulama kodu</label>
-        <input id="code" name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" required style="letter-spacing:.35em;font-size:22px;text-align:center" />
+        <input id="code" name="code" class="auth-code" dir="ltr" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" required />
       </div>
       <button class="btn" type="submit">Doğrula</button>
-      <button class="btn ghost" type="button" data-act="resendCode">Kodu tekrar gönder</button>
-    </form>
-  </div>`;
+      <button class="auth-link" type="button" data-act="resendCode">Kodu tekrar gönder</button>
+    </form>`,
+});
 
 actions['form:code'] = async (form) => {
   try {
@@ -420,22 +551,20 @@ actions.resendCode = async () => {
 };
 
 // --- consent: 18+ and terms ---
-views.consent = () => `
-  <div class="screen stack-lg" style="padding-top:28px">
-    <div class="stack" style="gap:6px">
-      <span class="badge18" style="color:var(--danger);align-self:flex-start">18+</span>
-      <h1>Başlamadan önce</h1>
-      <p class="muted">Atay 18 yaş ve üzeri içindir. Devam etmek için yaşını ve koşulları onayla.</p>
-    </div>
-    <form class="stack" data-form="consent">
+views.consent = () => authShell({
+  photo: 'detail',
+  title: 'Başlamadan önce',
+  sub: 'Atay 18 yaş ve üzeri içindir. Devam etmek için yaşını ve koşulları onayla.',
+  body: `
+    <form class="auth-card" data-form="consent">
       <label class="check"><input type="checkbox" name="age18" required /> <span>18 yaşından büyüğüm.</span></label>
       <label class="check"><input type="checkbox" name="terms" required /> <span><a href="/terms.html" target="_blank" rel="noreferrer" style="color:inherit"><b>Kullanım Koşulları</b></a>'nı ve <b>Gizlilik Politikası</b>'nı okudum, kabul ediyorum.</span></label>
       <label class="check"><input type="checkbox" name="rules" required /> <span>Saygılı davranacağım; taciz, tehdit ve uygunsuz içerik hesabımı kapatır.</span></label>
       <button class="btn" type="submit">Kabul et ve devam et</button>
-      <button class="btn ghost" type="button" data-act="logout">Vazgeç</button>
-      <p class="tiny muted">Onayın tarih ve sürüm bilgisiyle birlikte kaydedilir (sürüm ${esc(S.config?.termsVersion || '')}).</p>
-    </form>
-  </div>`;
+      <button class="auth-link" type="button" data-act="logout">Vazgeç</button>
+      <p class="auth-legal">Onayın tarih ve sürüm bilgisiyle birlikte kaydedilir (sürüm ${esc(S.config?.termsVersion || '')}).</p>
+    </form>`,
+});
 
 actions['form:consent'] = async (form) => {
   try {
@@ -817,8 +946,7 @@ views.discover = () => {
   const p = list[0];
   const dist = km(p.distance_km);
   return `
-    <div class="topbar"><h1>Keşfet</h1><div class="spacer"></div>
-      <span class="tiny muted">${list.length} kişi</span>
+    <div class="topbar deck-top">${wordmark('top-mark')}<div class="spacer"></div>
       <button class="icon-btn" data-act="reloadDeck" aria-label="Yenile">↻</button></div>
     <div class="screen">
       <div class="deck" id="deck">
@@ -838,11 +966,11 @@ views.discover = () => {
         <button class="super-btn" data-act="superLike" aria-label="Süper beğeni">${ico('star', 20)}<span>Süper beğeni</span><span class="n">${S.user?.super_likes ?? 0}</span></button>
       </div>
       <div class="deck-actions">
-        <button class="no" data-act="pass" aria-label="Geç">${ico('x', 26)}</button>
+        <button class="no" data-act="pass" aria-label="Geç">${ico('x', 24)}</button>
         <button class="hello" data-act="hello" aria-label="Merhaba de">${ico('hello', 26)}</button>
-        <button class="yes" data-act="like" aria-label="Beğen">${ico('heart', 26)}</button>
+        <button class="yes" data-act="like" aria-label="Beğen">${ico('heart', 32)}</button>
       </div>
-      <p class="tiny muted center" style="margin-top:14px">Sağa kaydır beğenmek için, sola kaydır geçmek için. İlk mesajın istek olarak gider.</p>
+      <p class="deck-hint">Sağa kaydır beğenmek için, sola kaydır geçmek için. İlk mesajın istek olarak gider.</p>
     </div>`;
 };
 
@@ -1050,6 +1178,7 @@ async function openChat(el) {
   const id = el.dataset.id;
   S.contactWarn = null; S.draft = '';
   closeSheet();
+  beginNav('chat');
   S.view = { name: 'chat', id };
   render();
   try {
@@ -1629,6 +1758,10 @@ actions.openWhoLiked = async () => {
 // --- me ---
 views.coins.mount = () => ensureCatalog();
 
+function langShort() {
+  const l = LANGS.find(x => x.code === lang()) || LANGS[0];
+  return l.short;
+}
 function langLabel() {
   const l = LANGS.find(x => x.code === lang()) || LANGS[0];
   return l.label;
@@ -1658,7 +1791,7 @@ views.me = () => {
   const u = S.user || {};
   return `
     <div class="topbar"><h1>Profil</h1></div>
-    <div class="screen stack-lg">
+    <div class="screen stack-lg profile-screen">
       <div class="card row" style="gap:14px">
         <span class="avatar lg">${u.photos?.[0] ? `<img class="avatar lg" src="${esc(u.photos[0])}" alt="" />` : ico('user', 28)}</span>
         <div style="flex:1">
@@ -2130,6 +2263,7 @@ export function mountAtay(root, opts = {}) {
   $toast = root.querySelector('#toast-root') || document.getElementById('toast-root');
   if (opts.skin) S.skin = opts.skin;
   document.documentElement.dataset.skin = S.skin;
+  installSwipe();
   boot();
 }
 

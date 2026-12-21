@@ -110,7 +110,6 @@ export default {
   "Arama sırasında şikayet": "شكوى أثناء المكالمة",
   "Şikayet alındı, arama kapatıldı.": "تم استلام الشكوى وأُغلقت المكالمة.",
   "yükleniyor…": "جارٍ التحميل…",
-  "Kahve bahane, tanışmak esas. Telefonunla giriş yap.": "القهوة حجة، والتعرّف هو المقصد. الدخول برقم هاتفك.",
   "Telefon numarası": "رقم الهاتف",
   "Kod gönder": "إرسال الرمز",
   "Kullanım Koşulları": "شروط الاستخدام",
@@ -458,4 +457,7 @@ export default {
   "Hesabın silindi.": "تم حذف حسابك.",
   "Doğrulama reddedildi": "تم رفض التحقق",
   "altın/dk": "عملة/دقيقة",
+  "Ekranda başlar, masada biter.": "يبدأ على الشاشة، وينتهي على الطاولة.",
+  "Devam ederek Kullanım Koşulları ve Gizlilik Politikası'nı kabul edersin.": "بالمتابعة فإنك توافق على شروط الاستخدام وسياسة الخصوصية.",
+  "18 yaş ve üzeri": "18 سنة أو أكثر",
 };
