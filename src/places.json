@@ -1,0 +1,722 @@
+[
+ {
+  "city": "İstanbul",
+  "name": "World House Coffee Co.",
+  "area": "Beyoğlu / Galata",
+  "lat": 41.026511,
+  "lng": 28.974659,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=World+House+Coffee+Co.&query_place_id=ChIJu1Zy3vS5yhQR021UO6b1i5g",
+  "note": "Specialty coffee; Google 4.8 (1,552)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Hafız Mustafa 1864 Meydan",
+  "area": "Beyoğlu / Taksim",
+  "lat": 41.03643,
+  "lng": 28.985231,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Haf%C4%B1z+Mustafa+1864+Meydan&query_place_id=ChIJ6UZT_mS3yhQRa6ntiwZfsM8",
+  "note": "Dessert & Turkish sweets; Google 4.7 (18,929)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Viyana kahvesi",
+  "area": "Beşiktaş",
+  "lat": 41.04315,
+  "lng": 29.003666,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Viyana+kahvesi&query_place_id=ChIJM42h4ya3yhQRTE3WOwbp6rA",
+  "note": "Cheesecake & dessert cafe; Google 4.6 (2,109)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "O Coffee",
+  "area": "Beşiktaş / Türkali",
+  "lat": 41.045575,
+  "lng": 29.002168,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=O+Coffee&query_place_id=ChIJhciLDBO3yhQRKRDTRZkadB0",
+  "note": "Specialty coffee; Google 4.6 (3,671)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Kahverengi Roastery Nişantaşı",
+  "area": "Şişli / Nişantaşı",
+  "lat": 41.052647,
+  "lng": 28.992024,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Kahverengi+Roastery+Ni%C5%9Fanta%C5%9F%C4%B1&query_place_id=ChIJwZX5Q8i3yhQRK4OfTSokEFA",
+  "note": "Specialty coffee roastery; Google 4.7 (1,257)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Hafız Mustafa 1864 Nişantaşı",
+  "area": "Şişli / Nişantaşı",
+  "lat": 41.050699,
+  "lng": 28.990761,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Haf%C4%B1z+Mustafa+1864+Ni%C5%9Fanta%C5%9F%C4%B1&query_place_id=ChIJKYtsId-3yhQROu-9ICO7BHo",
+  "note": "Dessert & Turkish sweets; Google 4.8 (7,039)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Coffee Department",
+  "area": "Fatih / Balat",
+  "lat": 41.032857,
+  "lng": 28.945796,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Coffee+Department&query_place_id=ChIJ6UdvjgS6yhQR1BfgC23KDEs",
+  "note": "Specialty coffee roastery; Google 4.7 (689)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Cigdem Patisserie",
+  "area": "Fatih / Sultanahmet",
+  "lat": 41.008239,
+  "lng": 28.974472,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Cigdem+Patisserie&query_place_id=ChIJ8zWVFZa5yhQRVJHEIQ2QE7U",
+  "note": "Patisserie; Google 4.5 (1,804)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Cho Coffee Roastery & Artizan Bakery",
+  "area": "Bakırköy",
+  "lat": 40.979008,
+  "lng": 28.874824,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Cho+Coffee+Roastery+%26+Artizan+Bakery&query_place_id=ChIJA8xnCmC9yhQRflgaEbyIUWQ",
+  "note": "Specialty coffee & bakery; Google 4.9 (173)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Marlens Patisserie",
+  "area": "Bakırköy",
+  "lat": 40.978524,
+  "lng": 28.878377,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Marlens+Patisserie&query_place_id=ChIJo3Cw9Ti9yhQRZmtb9Dr_-6U",
+  "note": "Patisserie; Google 4.8 (45)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Walter's Coffee Roastery",
+  "area": "Kadıköy / Caferağa",
+  "lat": 40.984841,
+  "lng": 29.0261,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Walter%27s+Coffee+Roastery&query_place_id=ChIJ1QbFIWG4yhQRZre_Qwdk7po",
+  "note": "Specialty coffee roastery; Google 4.3 (2,775)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Baylan",
+  "area": "Kadıköy / Caferağa",
+  "lat": 40.990342,
+  "lng": 29.023736,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Baylan&query_place_id=ChIJYeZr6me4yhQRRtlqAlFv5_A",
+  "note": "Historic patisserie (since 1923); Google 4.2 (4,709)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "La Veria Coffee Üsküdar",
+  "area": "Üsküdar / Mimar Sinan",
+  "lat": 41.024178,
+  "lng": 29.014917,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=La+Veria+Coffee+%C3%9Csk%C3%BCdar&query_place_id=ChIJO2weAOu3yhQRWFb-lDvWsAc",
+  "note": "Specialty coffee; Google 4.9 (438)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Seyir Üsküdar Kafe",
+  "area": "Üsküdar",
+  "lat": 41.026235,
+  "lng": 29.016156,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Seyir+%C3%9Csk%C3%BCdar+Kafe&query_place_id=ChIJA_cQawC3yhQRr5OV0ClczpQ",
+  "note": "Cafe with view, quiet; Google 4.9 (292)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Greenwich Coffee Watergarden",
+  "area": "Ataşehir / Barbaros",
+  "lat": 40.998393,
+  "lng": 29.099691,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Greenwich+Coffee+Watergarden&query_place_id=ChIJmQC7-_bJyhQRsrpwgsEV7Nk",
+  "note": "Specialty coffee; Google 4.9 (119)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Veluna Dessert & Coffee",
+  "area": "Ataşehir / Küçükbakkalköy",
+  "lat": 40.97952,
+  "lng": 29.105826,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Veluna+Dessert+%26+Coffee&query_place_id=ChIJQ7k19MLHyhQRxVSiLWNGZDI",
+  "note": "Dessert & coffee; Google 5.0 (156)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Qarwan Coffee",
+  "area": "Maltepe / Zümrütevler",
+  "lat": 40.939069,
+  "lng": 29.142018,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Qarwan+Coffee&query_place_id=ChIJv78hwunFyhQRXBlXslDsv24",
+  "note": "Coffee & dessert; Google 4.8 (629)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Pama Coffee",
+  "area": "Pendik / Batı",
+  "lat": 40.879906,
+  "lng": 29.231475,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Pama+Coffee&query_place_id=ChIJN0hBL3vcyhQRy1IOkD5hN80",
+  "note": "Specialty coffee; Google 4.8 (152)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "İmesta Coffee & Roastery Yamanevler",
+  "area": "Ümraniye / Yamanevler",
+  "lat": 41.023054,
+  "lng": 29.113757,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=%C4%B0mesta+Coffee+%26+Roastery+Yamanevler&query_place_id=ChIJEWlqH13JyhQR2N8MweaHBjA",
+  "note": "Specialty coffee roastery; Google 4.9 (187)"
+ },
+ {
+  "city": "İstanbul",
+  "name": "Â La Lune Patisserie - Ümraniye (Kruvasan & Kahve)",
+  "area": "Ümraniye",
+  "lat": 41.026027,
+  "lng": 29.092053,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=%C3%82+La+Lune+Patisserie+-+%C3%9Cmraniye+%28Kruvasan+%26+Kahve%29&query_place_id=ChIJsUpbWFDJyhQRD8owg3qA8xw",
+  "note": "Patisserie, croissant & coffee; Google 4.7 (3,097)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Melanj Coffee Roastery",
+  "area": "Kızılay",
+  "lat": 39.919918,
+  "lng": 32.851593,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Melanj+Coffee+Roastery&query_place_id=ChIJmVQKYyBP0xQRdstY9F678wQ",
+  "note": "Specialty coffee roastery; Google 4.9 (520)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Verte Coffee House",
+  "area": "Kızılay",
+  "lat": 39.922492,
+  "lng": 32.850207,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Verte+Coffee+House&query_place_id=ChIJu38xAyhP0xQRjRIRycvj29M",
+  "note": "Specialty coffee; Google 4.9 (1,205)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Le'Mate Coffee",
+  "area": "Kültür (Kızılay)",
+  "lat": 39.921074,
+  "lng": 32.8618,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Le%27Mate+Coffee&query_place_id=ChIJDyv6KcVP0xQRWEKZSCQZIyI",
+  "note": "Specialty coffee; Google 4.9 (338)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Ade Miel Coffee Shop",
+  "area": "Kocatepe",
+  "lat": 39.918114,
+  "lng": 32.858502,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Ade+Miel+Coffee+Shop&query_place_id=ChIJQ5E2vElP0xQREwMBgPjDcL8",
+  "note": "Specialty coffee; Google 4.7 (477)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Ma Petite Coffee&Cake",
+  "area": "Tunalı / Remzi Oğuz Arık",
+  "lat": 39.906973,
+  "lng": 32.860599,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Ma+Petite+Coffee%26Cake&query_place_id=ChIJGV_Ra9IJgkAR8MqVyM_wcfk",
+  "note": "Coffee & cake; Google 4.9 (355)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Â La Lune Patisserie - Tunalı Ankara (Kruvasan & Kahve)",
+  "area": "Tunalı Hilmi",
+  "lat": 39.902045,
+  "lng": 32.861658,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=%C3%82+La+Lune+Patisserie+-+Tunal%C4%B1+Ankara+%28Kruvasan+%26+Kahve%29&query_place_id=ChIJlSkuCuBP0xQR8UBySWbvx6o",
+  "note": "Patisserie, croissant & coffee; Google 4.8 (839)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Hüdaverdi Breakfast & Coffee",
+  "area": "Tunalı Hilmi",
+  "lat": 39.904925,
+  "lng": 32.860353,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=H%C3%BCdaverdi+Breakfast+%26+Coffee&query_place_id=ChIJm9wtI7xP0xQRu8-NklHddyc",
+  "note": "Breakfast & coffee; Google 4.8 (175)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Paper Roasting Coffee & Chocolate - Bestekar",
+  "area": "Kavaklıdere",
+  "lat": 39.909695,
+  "lng": 32.858467,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Paper+Roasting+Coffee+%26+Chocolate+-+Bestekar&query_place_id=ChIJZ_U5cqZP0xQROR8e7LGqOZA",
+  "note": "Coffee & chocolate; Google 4.2 (867)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Â La Lune Patisserie - Bahçelievler Ankara (Kruvasan & Kahve)",
+  "area": "Bahçelievler / 7. Cadde",
+  "lat": 39.924518,
+  "lng": 32.825215,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=%C3%82+La+Lune+Patisserie+-+Bah%C3%A7elievler+Ankara+%28Kruvasan+%26+Kahve%29&query_place_id=ChIJN8x9BAxP0xQRufCZfTUt2XY",
+  "note": "Patisserie, croissant & coffee; Google 4.8 (4,668)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Roamers Coffee & Roastery",
+  "area": "Yukarı Bahçelievler",
+  "lat": 39.922977,
+  "lng": 32.823677,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Roamers+Coffee+%26+Roastery&query_place_id=ChIJLRcEY_lP0xQRQWGtjHDjX5Q",
+  "note": "Specialty coffee roastery; Google 4.7 (175)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Lavinia Chocolate Waffle Coffee 7.Cadde",
+  "area": "Bahçelievler / 7. Cadde",
+  "lat": 39.920169,
+  "lng": 32.827309,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Lavinia+Chocolate+Waffle+Coffee+7.Cadde&query_place_id=ChIJF20_dwBP0xQROCAA5QjGfMU",
+  "note": "Dessert, waffle & coffee; Google 4.5 (301)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Amelie's Garden",
+  "area": "Güvenevler",
+  "lat": 39.900267,
+  "lng": 32.857639,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Amelie%27s+Garden&query_place_id=ChIJwfVvGZ9P0xQRl0DkdOU8ddA",
+  "note": "Garden cafe; Google 4.5 (1,947)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Nitka Coffee&Roastery",
+  "area": "Aziziye / Çankaya",
+  "lat": 39.895168,
+  "lng": 32.850218,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Nitka+Coffee%26Roastery&query_place_id=ChIJYeDpfrlP0xQRmW_HfNuHz7s",
+  "note": "Specialty coffee roastery; Google 5.0 (235)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Coffee Craft Town",
+  "area": "Çayyolu / Mutlukent",
+  "lat": 39.895896,
+  "lng": 32.705054,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Coffee+Craft+Town&query_place_id=ChIJ800ammI40xQRLUz0UCceC6Q",
+  "note": "Cafe; Google 4.4 (1,495)"
+ },
+ {
+  "city": "Ankara",
+  "name": "Shelby Sokak Coffee",
+  "area": "Çukurambar / İşçi Blokları",
+  "lat": 39.897244,
+  "lng": 32.799247,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Shelby+Sokak+Coffee&query_place_id=ChIJLaYnR5NH0xQRqGnvHRk8bXA",
+  "note": "Specialty coffee; Google 4.8 (93)"
+ },
+ {
+  "city": "İzmir",
+  "name": "Soviet Coffee Gallery",
+  "area": "Alsancak",
+  "lat": 38.435073,
+  "lng": 27.144161,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Soviet+Coffee+Gallery&query_place_id=ChIJqTQyHoXZuxQR6t6s_tZrKo0",
+  "note": "Specialty coffee; Google 5.0 (689)"
+ },
+ {
+  "city": "İzmir",
+  "name": "Poka Coffee Roasters",
+  "area": "Alsancak",
+  "lat": 38.440102,
+  "lng": 27.143798,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Poka+Coffee+Roasters&query_place_id=ChIJMZ2NoUTYuxQRNK5Y3A85cZY",
+  "note": "Specialty coffee roastery; Google 4.5 (608)"
+ },
+ {
+  "city": "İzmir",
+  "name": "inn coffee",
+  "area": "Alsancak",
+  "lat": 38.438917,
+  "lng": 27.145648,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=inn+coffee&query_place_id=ChIJDQbt2yDZuxQRnhNUkkBoGQI",
+  "note": "Specialty coffee; Google 4.9 (134)"
+ },
+ {
+  "city": "İzmir",
+  "name": "Kronotrop Alsancak Bakery",
+  "area": "Alsancak",
+  "lat": 38.433374,
+  "lng": 27.141541,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Kronotrop+Alsancak+Bakery&query_place_id=ChIJN3Mlf4LZuxQRDKG7uDkWFgI",
+  "note": "Specialty coffee & bakery; Google 4.7 (364)"
+ },
+ {
+  "city": "İzmir",
+  "name": "Leone Patisserie & Boulangerie - Alsancak",
+  "area": "Alsancak",
+  "lat": 38.430162,
+  "lng": 27.141238,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Leone+Patisserie+%26+Boulangerie+-+Alsancak&query_place_id=ChIJT8TzfljYuxQRvb4mx_xujcU",
+  "note": "Patisserie & boulangerie; Google 4.5 (2,226)"
+ },
+ {
+  "city": "İzmir",
+  "name": "Marilen Atelier Pâtisserie",
+  "area": "Alsancak",
+  "lat": 38.432361,
+  "lng": 27.139616,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Marilen+Atelier+P%C3%A2tisserie&query_place_id=ChIJ4eJFnJnZuxQR7OsxdJdQWaQ",
+  "note": "Patisserie; Google 4.6 (312)"
+ },
+ {
+  "city": "İzmir",
+  "name": "TOOL Specialty Coffee",
+  "area": "Bostanlı (Karşıyaka)",
+  "lat": 38.45759,
+  "lng": 27.099524,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=TOOL+Specialty+Coffee&query_place_id=ChIJIXt-f3vZuxQRMH7xxqiCthg",
+  "note": "Specialty coffee; Google 5.0 (42)"
+ },
+ {
+  "city": "İzmir",
+  "name": "Sipp Coffee Breakfast",
+  "area": "Bostanlı (Karşıyaka)",
+  "lat": 38.459028,
+  "lng": 27.096074,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Sipp+Coffee+Breakfast&query_place_id=ChIJEVzP10TZuxQReKAsieX7Vfw",
+  "note": "Coffee & breakfast; Google 4.7 (106)"
+ },
+ {
+  "city": "İzmir",
+  "name": "Spect Coffee House",
+  "area": "Karşıyaka / Bahçelievler",
+  "lat": 38.464401,
+  "lng": 27.121176,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Spect+Coffee+House&query_place_id=ChIJ_9KsCIHZuxQRJbtb6ZRE7JU",
+  "note": "Specialty coffee; Google 4.9 (173)"
+ },
+ {
+  "city": "İzmir",
+  "name": "the Jack Coffee Co.",
+  "area": "Bornova",
+  "lat": 38.46253,
+  "lng": 27.214541,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=the+Jack+Coffee+Co.&query_place_id=ChIJe4hptobZuxQRfjVSOVzy3Jw",
+  "note": "Specialty coffee; Google 4.8 (164)"
+ },
+ {
+  "city": "İzmir",
+  "name": "Silent Cafe Bornova",
+  "area": "Bornova",
+  "lat": 38.46432,
+  "lng": 27.216094,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Silent+Cafe+Bornova&query_place_id=ChIJy1Tn33F9uRQR4Pec6JjWU1Y",
+  "note": "Quiet cafe; Google 4.8 (344)"
+ },
+ {
+  "city": "İzmir",
+  "name": "Suity Coffee",
+  "area": "Bornova / Erzene",
+  "lat": 38.464672,
+  "lng": 27.223173,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Suity+Coffee&query_place_id=ChIJJda55-h9uRQREcMeDOy8jXw",
+  "note": "Specialty coffee; Google 4.7 (62)"
+ },
+ {
+  "city": "İzmir",
+  "name": "Kronotrop Göztepe",
+  "area": "Göztepe",
+  "lat": 38.404787,
+  "lng": 27.098773,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Kronotrop+G%C3%B6ztepe&query_place_id=ChIJ8warv7XZuxQR5ZT8V4diUkA",
+  "note": "Specialty coffee; Google 4.7 (266)"
+ },
+ {
+  "city": "İzmir",
+  "name": "By the Way Coffee",
+  "area": "Göztepe seaside",
+  "lat": 38.408369,
+  "lng": 27.108542,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=By+the+Way+Coffee&query_place_id=ChIJW59-HRTfuxQRF_X9HbuwS1k",
+  "note": "Coffee, seaside; Google 4.8 (293)"
+ },
+ {
+  "city": "İzmir",
+  "name": "Versailles Patisserie",
+  "area": "Güzelyalı",
+  "lat": 38.400541,
+  "lng": 27.09289,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Versailles+Patisserie&query_place_id=ChIJ7ae6F7GuvhQRWAllNY3cDn0",
+  "note": "Patisserie; Google 4.3 (502)"
+ },
+ {
+  "city": "Antalya",
+  "name": "Brevio Coffee",
+  "area": "Muratpaşa centre",
+  "lat": 36.88545,
+  "lng": 30.70407,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Brevio+Coffee&query_place_id=ChIJe10t0n2RwxQRcgmapvdf1wY",
+  "note": "Specialty coffee; Google 4.9 (250)"
+ },
+ {
+  "city": "Antalya",
+  "name": "The Beaver Coffee Shop Kaleiçi",
+  "area": "Kaleiçi",
+  "lat": 36.884967,
+  "lng": 30.706253,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=The+Beaver+Coffee+Shop+Kalei%C3%A7i&query_place_id=ChIJ3ZdDHTWRwxQREWsxNO_agbg",
+  "note": "Specialty coffee; Google 4.6 (468)"
+ },
+ {
+  "city": "Antalya",
+  "name": "Vola Coffee",
+  "area": "Muratpaşa centre",
+  "lat": 36.881447,
+  "lng": 30.708002,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Vola+Coffee&query_place_id=ChIJN9t0g-SRwxQR7Ybat62OGY4",
+  "note": "Specialty coffee; Google 4.7 (139)"
+ },
+ {
+  "city": "Antalya",
+  "name": "NYRA Coffee - Işıklar",
+  "area": "Işıklar / Muratpaşa",
+  "lat": 36.885922,
+  "lng": 30.708809,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=NYRA+Coffee+-+I%C5%9F%C4%B1klar&query_place_id=ChIJ76GVZ3GRwxQRYlLBb0ggQKE",
+  "note": "Specialty coffee; Google 4.8 (214)"
+ },
+ {
+  "city": "Antalya",
+  "name": "La Bergamote Patisserie & illy Coffee",
+  "area": "Fener",
+  "lat": 36.852973,
+  "lng": 30.752254,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=La+Bergamote+Patisserie+%26+illy+Coffee&query_place_id=ChIJb8k7xkGbwxQRgn5Qt_hDbL4",
+  "note": "Patisserie & coffee; Google 4.9 (1,514)"
+ },
+ {
+  "city": "Antalya",
+  "name": "Cafe Molin",
+  "area": "Yeşilbahçe",
+  "lat": 36.868725,
+  "lng": 30.721802,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Cafe+Molin&query_place_id=ChIJT0ba8UybwxQRB-pEYSviO24",
+  "note": "Cafe; Google 4.9 (342)"
+ },
+ {
+  "city": "Antalya",
+  "name": "MEF Space Café | Coffee, Matcha and Bakery",
+  "area": "Fener",
+  "lat": 36.84848,
+  "lng": 30.758957,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=MEF+Space+Caf%C3%A9+%7C+Coffee%2C+Matcha+and+Bakery&query_place_id=ChIJO7iNAs2bwxQR0EwfvMcOs78",
+  "note": "Coffee, matcha & bakery; Google 4.8 (1,273)"
+ },
+ {
+  "city": "Antalya",
+  "name": "Bitte Chocolate & Patisserie",
+  "area": "Şirinyalı",
+  "lat": 36.857498,
+  "lng": 30.741002,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Bitte+Chocolate+%26+Patisserie&query_place_id=ChIJEX_7NqWbwxQRcp-_ad4ja-k",
+  "note": "Chocolate & patisserie; Google 4.6 (496)"
+ },
+ {
+  "city": "Antalya",
+  "name": "Kans' Coffee",
+  "area": "Bahçelievler",
+  "lat": 36.885194,
+  "lng": 30.686027,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Kans%27+Coffee&query_place_id=ChIJNZZvwk2RwxQRrkolVFG0et0",
+  "note": "Specialty coffee; Google 4.9 (380)"
+ },
+ {
+  "city": "Antalya",
+  "name": "Chemex Coffee Konyaaltı",
+  "area": "Konyaaltı / Meltem",
+  "lat": 36.882571,
+  "lng": 30.671702,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Chemex+Coffee+Konyaalt%C4%B1&query_place_id=ChIJgek25byRwxQR9YgLl_s13DU",
+  "note": "Specialty coffee; Google 5.0 (98)"
+ },
+ {
+  "city": "Antalya",
+  "name": "Mackbear Coffee CO.",
+  "area": "Konyaaltı / Arapsuyu",
+  "lat": 36.872757,
+  "lng": 30.654641,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Mackbear+Coffee+CO.&query_place_id=ChIJ_3FjZSORwxQRikEv_VakXVw",
+  "note": "Specialty coffee; Google 4.6 (1,157)"
+ },
+ {
+  "city": "Antalya",
+  "name": "Ev's Artisan Bakery & Coffee",
+  "area": "Konyaaltı / Kuşkavağı",
+  "lat": 36.872638,
+  "lng": 30.650878,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Ev%27s+Artisan+Bakery+%26+Coffee&query_place_id=ChIJW5yBebiRwxQREVGxvMBV5yU",
+  "note": "Artisan bakery & coffee; Google 4.8 (155)"
+ },
+ {
+  "city": "Antalya",
+  "name": "Chattanooga Cafe Antalya",
+  "area": "Lara / Çağlayan",
+  "lat": 36.852745,
+  "lng": 30.771703,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Chattanooga+Cafe+Antalya&query_place_id=ChIJ1-mjL5ObwxQR422Gv3PQXEk",
+  "note": "Cafe; Google 5.0 (646)"
+ },
+ {
+  "city": "Antalya",
+  "name": "Nobler Coffee Shop",
+  "area": "Fener / Lara",
+  "lat": 36.851848,
+  "lng": 30.760658,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Nobler+Coffee+Shop&query_place_id=ChIJ_S6o7wKbwxQRlxyXq-vdhjc",
+  "note": "Specialty coffee; Google 4.8 (310)"
+ },
+ {
+  "city": "Antalya",
+  "name": "Hol Coffee",
+  "area": "Şirinyalı / Lara",
+  "lat": 36.853091,
+  "lng": 30.747284,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Hol+Coffee&query_place_id=ChIJD3IPqUCbwxQRwNRoyzm_vo4",
+  "note": "Specialty coffee; Google 4.8 (75)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "The Mass Coffee",
+  "area": "Alaçatı centre / 11026/1 Sk",
+  "lat": 38.285054,
+  "lng": 26.374166,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=The+Mass+Coffee&query_place_id=ChIJSyBTDVZ5uxQR7KIvoSrNtxA",
+  "note": "Specialty coffee; Google 4.9 (103)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Unda Alaçatı",
+  "area": "Alaçatı centre / 2000. Sk",
+  "lat": 38.282522,
+  "lng": 26.37294,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Unda+Ala%C3%A7at%C4%B1&query_place_id=ChIJE048jch5uxQR1zqbcvo34f0",
+  "note": "Cafe & bakery; Google 4.9 (149)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Local Cups Coffee Society Alaçatı",
+  "area": "Alaçatı centre / 2047. Sk",
+  "lat": 38.277982,
+  "lng": 26.372972,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Local+Cups+Coffee+Society+Ala%C3%A7at%C4%B1&query_place_id=ChIJtVWLacd5uxQR7BuF8gWkyCk",
+  "note": "Specialty coffee; Google 4.5 (139)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Apéro Bakery & Sandwicherie",
+  "area": "Alaçatı centre / 2047. Sk",
+  "lat": 38.278276,
+  "lng": 26.372794,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Ap%C3%A9ro+Bakery+%26+Sandwicherie&query_place_id=ChIJ1UEp7Tx5uxQRjRzF9H58zHA",
+  "note": "Bakery & sandwiches; Google 4.8 (220)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "matcha Mia",
+  "area": "Alaçatı centre / 12012. Sk",
+  "lat": 38.281316,
+  "lng": 26.373883,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=matcha+Mia&query_place_id=ChIJ43aNb4J5uxQRKtRkbQi4IW0",
+  "note": "Matcha & coffee; Google 4.6 (146)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Schiller Kaffee Go Alaçatı",
+  "area": "Alaçatı centre / 2012. Sk",
+  "lat": 38.281759,
+  "lng": 26.373504,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Schiller+Kaffee+Go+Ala%C3%A7at%C4%B1&query_place_id=ChIJu5m8m-WXuxQRJhc3lYYmfkA",
+  "note": "Coffee house; Google 4.4 (269)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Alaköy Pastanesi",
+  "area": "Alaçatı centre / 1020. Sk",
+  "lat": 38.283315,
+  "lng": 26.374114,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Alak%C3%B6y+Pastanesi&query_place_id=ChIJ8e9a1sl5uxQRBk26BaMTKQM",
+  "note": "Patisserie; Google 4.6 (1,291)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Berry Coffee Company Alaçatı",
+  "area": "Alaçatı centre / Uğur Mumcu Cd",
+  "lat": 38.28709,
+  "lng": 26.375096,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Berry+Coffee+Company+Ala%C3%A7at%C4%B1&query_place_id=ChIJ9cEp08R5uxQR3zyREtyQNlQ",
+  "note": "Coffee shop; Google 4.6 (92)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Bumba Breakfast Club",
+  "area": "Alaçatı centre / 12000. Sk",
+  "lat": 38.282519,
+  "lng": 26.373521,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Bumba+Breakfast+Club&query_place_id=ChIJXYB3dN94uxQR084m_XYLz4o",
+  "note": "Breakfast & brunch restaurant; Google 4.6 (2,227)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Budins Alaçatı",
+  "area": "Alaçatı centre / 12047. Sk",
+  "lat": 38.278534,
+  "lng": 26.372837,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Budins+Ala%C3%A7at%C4%B1&query_place_id=ChIJz7a2-YGRuxQR0rFx6xg_fHc",
+  "note": "Restaurant; Google 4.9 (579)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Köşe Bahçe Kahvaltı",
+  "area": "Alaçatı centre / 12038. Sk",
+  "lat": 38.279274,
+  "lng": 26.373626,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=K%C3%B6%C5%9Fe+Bah%C3%A7e+Kahvalt%C4%B1&query_place_id=ChIJa2YiBHx7uxQR7L6QwZXQG7s",
+  "note": "Garden breakfast restaurant; Google 4.7 (419)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Mahalle Alaçatı",
+  "area": "Alaçatı centre / Cumhuriyet Cd",
+  "lat": 38.282881,
+  "lng": 26.375955,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Mahalle+Ala%C3%A7at%C4%B1&query_place_id=ChIJE5_4RN54uxQRWEyiW3Z8Q2A",
+  "note": "Cafe, restaurant & bar; Google 4.6 (1,134)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Paprica Ristorante Alacati",
+  "area": "Alaçatı / İnönü Cd",
+  "lat": 38.284403,
+  "lng": 26.381786,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Paprica+Ristorante+Alacati&query_place_id=ChIJwV5R9954uxQRTcj_sXDQLAE",
+  "note": "Italian restaurant; Google 4.5 (3,951)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Sailors Alaçatı",
+  "area": "Alaçatı centre / 12012. Sk",
+  "lat": 38.280399,
+  "lng": 26.374797,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Sailors+Ala%C3%A7at%C4%B1&query_place_id=ChIJW269tb2XuxQRO1h0JS4T_Vs",
+  "note": "Restaurant; Google 4.5 (775)"
+ },
+ {
+  "city": "Alaçatı",
+  "name": "Hürmüz Ocakbaşi Kebap Restoran / Alaçatı",
+  "area": "Alaçatı centre / 11044 Sk",
+  "lat": 38.285568,
+  "lng": 26.374977,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=H%C3%BCrm%C3%BCz+Ocakba%C5%9Fi+Kebap+Restoran+%2F+Ala%C3%A7at%C4%B1&query_place_id=ChIJh3zfuUJ5uxQRzLBV8VAWlXE",
+  "note": "Kebab & ocakbaşı restaurant; Google 4.7 (1,945)"
+ }
+]

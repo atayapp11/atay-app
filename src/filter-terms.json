@@ -1,0 +1,824 @@
+[
+{
+"category": "insult",
+"kind": "word",
+"term": "aptal",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "salak",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "gerizekalı",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "gerzek",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "ahmak",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "beyinsiz",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "şerefsiz",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "orospu",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "piç",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "sürtük",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "oç",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "amk",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "aq",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "sik",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "yarrak",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "göt",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "pezevenk",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "hain",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "kaltak",
+"lang": "tr"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "غبي",
+"lang": "ar"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "حمار",
+"lang": "ar"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "كلب",
+"lang": "ar"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "حقير",
+"lang": "ar"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "قذر",
+"lang": "ar"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "تافه",
+"lang": "ar"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "خرا",
+"lang": "ar"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "شرموط",
+"lang": "ar"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "عرص",
+"lang": "ar"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "زبالة",
+"lang": "ar"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "idiot",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "stupid",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "moron",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "dumbass",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "retard",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "bitch",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "whore",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "slut",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "asshole",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "bastard",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "fuck you",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "motherfucker",
+"lang": "en"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "дурак",
+"lang": "ru"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "идиот",
+"lang": "ru"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "тупой",
+"lang": "ru"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "дебил",
+"lang": "ru"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "шлюха",
+"lang": "ru"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "сука",
+"lang": "ru"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "блядь",
+"lang": "ru"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "мразь",
+"lang": "ru"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "козел",
+"lang": "ru"
+},
+{
+"category": "insult",
+"kind": "word",
+"term": "козёл",
+"lang": "ru"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "sokak",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "sokağı",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "sok.",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "cadde",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "caddesi",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "cad.",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "bulvar",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "bulvarı",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "apartman",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "apartmanı",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "site",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "blok",
+"lang": "tr"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "شارع",
+"lang": "ar"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "زقاق",
+"lang": "ar"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "street",
+"lang": "en"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "avenue",
+"lang": "en"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "road",
+"lang": "en"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "building",
+"lang": "en"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "улица",
+"lang": "ru"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "переулок",
+"lang": "ru"
+},
+{
+"category": "street",
+"kind": "word",
+"term": "проспект",
+"lang": "ru"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "adres",
+"lang": "tr"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "adresi",
+"lang": "tr"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "ev adresi",
+"lang": "tr"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "kapı no",
+"lang": "tr"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "daire",
+"lang": "tr"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "kat",
+"lang": "tr"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "عنوان",
+"lang": "ar"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "عنوان البيت",
+"lang": "ar"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "address",
+"lang": "en"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "home address",
+"lang": "en"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "apartment",
+"lang": "en"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "адрес",
+"lang": "ru"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "домашний адрес",
+"lang": "ru"
+},
+{
+"category": "address",
+"kind": "word",
+"term": "квартира",
+"lang": "ru"
+},
+{
+"category": "venue",
+"kind": "regex",
+"term": "[A-ZÇĞİÖŞÜ][\\p{L}'’]+(\\s+[A-ZÇĞİÖŞÜ][\\p{L}'’]+)*\\s+(Cafe|Kafe|Restoran|Kahvecisi|Coffee)",
+"lang": "tr"
+},
+{
+"category": "link",
+"kind": "regex",
+"term": "(https?:\\/\\/|www\\.|\\b[a-z0-9-]{2,}\\.(com|net|org|tr|ly|me|io|co|app)\\b)",
+"lang": "tr"
+},
+{
+"category": "phone",
+"kind": "regex",
+"term": "(\\+?\\d[\\d\\s().-]{8,}\\d)",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "instagram",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "insta",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "facebook",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "tiktok",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "snapchat",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "telegram",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "whatsapp",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "twitter",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "discord",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "kik",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "signal",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "kullanıcı adı",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "kullanici adi",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "nick",
+"lang": "tr"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "انستقرام",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "انستغرام",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "انستا",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "فيسبوك",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "فيس بوك",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "تيك توك",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "سناب",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "سنابشات",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "تلجرام",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "تلغرام",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "تليجرام",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "واتساب",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "واتس",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "تويتر",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "ديسكورد",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "اسم المستخدم",
+"lang": "ar"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "username",
+"lang": "en"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "handle",
+"lang": "en"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "инстаграм",
+"lang": "ru"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "инста",
+"lang": "ru"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "фейсбук",
+"lang": "ru"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "тикток",
+"lang": "ru"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "снапчат",
+"lang": "ru"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "телеграм",
+"lang": "ru"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "ватсап",
+"lang": "ru"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "ватсапп",
+"lang": "ru"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "твиттер",
+"lang": "ru"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "дискорд",
+"lang": "ru"
+},
+{
+"category": "social",
+"kind": "word",
+"term": "ник",
+"lang": "ru"
+},
+{
+"category": "social",
+"kind": "regex",
+"term": "\\big\\b",
+"lang": "en"
+},
+{
+"category": "social",
+"kind": "regex",
+"term": "\\bfb\\b",
+"lang": "en"
+},
+{
+"category": "social",
+"kind": "regex",
+"term": "\\bwa\\b",
+"lang": "en"
+},
+{
+"category": "social",
+"kind": "regex",
+"term": "\\bdm\\b",
+"lang": "en"
+},
+{
+"category": "social",
+"kind": "regex",
+"term": "(^|[^a-z0-9])@[a-z0-9._]{2,}",
+"lang": "en"
+}
+]

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex,nofollow" />
+<meta name="theme-color" content="#2A1F19" />
+<title>Atay · Yönetim</title>
+<link rel="stylesheet" href="/styles.css" />
+<style>
+  body { background: #F6F1EA; }
+  .adm { max-width: 900px; margin: 0 auto; padding: 16px 14px 60px; display: grid; gap: 16px; }
+  .adm h1 { font-size: 20px; }
+  .grid2 { display: grid; gap: 10px; grid-template-columns: repeat(2, 1fr); }
+  .grid4 { display: grid; gap: 10px; grid-template-columns: repeat(2, 1fr); }
+  @media (min-width: 720px) { .grid4 { grid-template-columns: repeat(4, 1fr); } }
+  .stat { background: #fff; border: 1px solid #E7DACA; border-radius: 14px; padding: 12px; }
+  .stat b { display: block; font-size: 22px; }
+  .stat span { font-size: 12px; color: #8A7A6E; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid #E7DACA; vertical-align: top; }
+  th { font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; color: #8A7A6E; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; background: #F0DCC6; }
+  .tag.red { background: #F3D6D2; color: #8E2F20; }
+  .tag.green { background: #DCEBE2; color: #2F6A4C; }
+  .wrap { overflow-x: auto; background: #fff; border: 1px solid #E7DACA; border-radius: 14px; }
+  .nav { display: flex; gap: 8px; flex-wrap: wrap; }
+  .nav button { padding: 8px 14px; border-radius: 999px; border: 1px solid #E7DACA; background: #fff; cursor: pointer; font-size: 14px; }
+  .nav button[aria-current="true"] { background: #4A2E22; color: #FBF6EF; border-color: #4A2E22; }
+  .mini { font-size: 12px; color: #8A7A6E; }
+</style>
+</head>
+<body>
+<div class="adm" id="root"></div>
+<script type="module" src="/admin.js"></script>
+</body>
+</html>

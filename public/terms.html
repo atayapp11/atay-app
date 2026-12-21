@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Atay · Kullanım Koşulları</title>
+<style>
+  :root {
+    --bg: #FFFCF7; --surface: #FFFFFF; --surface-2: #FDF3E7; --ink: #2A1F19; --muted: #7D6E60;
+    --line: #F2E6D6; --brand: #CFB49C; --brand-hi: #DCC6B2; --brand-lo: #C0A088;
+    --brand-text: #6B4A32; --gold-hi: #FBEBC8; --gold: #F0D9A4; --gold-lo: #DFBE7C; --gold-ink: #4A3410;
+    --accent-soft: #FDEDD6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 0 40px; color: var(--ink); background: var(--bg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px; line-height: 1.55;
+  }
+  .wrap { max-width: 620px; margin: 0 auto; padding: 22px 20px 0; }
+  header {
+    position: sticky; top: 0; z-index: 5; padding: 16px 20px calc(14px + env(safe-area-inset-top));
+    background: linear-gradient(180deg, color-mix(in srgb, var(--surface) 94%, transparent), color-mix(in srgb, var(--bg) 88%, transparent));
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(10px);
+    box-shadow: inset 0 2px 0 rgba(255,255,255,.95), 0 8px 18px rgba(150,96,61,.06);
+  }
+  header .in { max-width: 620px; margin: 0 auto; display: flex; align-items: center; gap: 12px; }
+  header a {
+    display: grid; place-items: center; width: 40px; height: 40px; border-radius: 999px; text-decoration: none;
+    color: var(--brand-ink, #2E1C10); border: 1px solid var(--brand-lo);
+    background: linear-gradient(180deg, var(--brand-hi), var(--brand) 55%, var(--brand-lo));
+    box-shadow: inset 0 2px 0 rgba(255,255,255,.6), 0 6px 14px rgba(120,84,58,.2);
+  }
+  h1 { font-size: 20px; margin: 0; letter-spacing: -.01em; }
+  h2 { font-size: 16.5px; margin: 26px 0 8px; }
+  p, li { margin: 8px 0; }
+  .meta { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .card {
+    margin-top: 14px; padding: 16px; border-radius: 18px; border: 1px solid var(--line);
+    background: linear-gradient(180deg, #FFFFFF 0%, color-mix(in srgb, var(--surface) 96%, var(--accent-soft)) 40%, color-mix(in srgb, var(--surface) 83%, var(--accent-soft)) 100%);
+    box-shadow: inset 0 2px 0 #fff, inset 0 -10px 18px rgba(150,96,61,.045), 0 14px 30px rgba(150,96,61,.13);
+  }
+  .gold {
+    margin-top: 14px; padding: 16px; border-radius: 18px; border: 1px solid var(--gold-lo); color: var(--gold-ink);
+    background: linear-gradient(180deg, var(--gold-hi), var(--gold) 58%, var(--gold-lo));
+    box-shadow: inset 0 2px 0 rgba(255,255,255,.7), 0 12px 26px rgba(150,110,40,.18);
+  }
+  .gold h2 { margin-top: 0; }
+  ul { padding-left: 20px; }
+  strong { font-weight: 700; }
+  a { color: var(--brand-text); }
+
+  .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+  .langs a { font-size: 13px; text-decoration: none; color: var(--brand-text); border: 1px solid rgba(150,96,61,.28); border-radius: 999px; padding: 6px 12px; background: rgba(255,255,255,.6); }
+  .langs a[aria-current="page"] { background: var(--brand); color: var(--brand-ink); border-color: var(--brand-lo); font-weight: 700; }
+  [dir="rtl"] body { text-align: right; }
+  [dir="rtl"] header .in { flex-direction: row-reverse; }
+  [dir="rtl"] ul { padding-right: 20px; padding-left: 0; }
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a href="/" aria-label="Geri">&#8592;</a>
+  <div>
+    <h1>Kullanım Koşulları</h1>
+    <div class="meta">Sürüm 2026-12-20.2 · Atay</div>
+  </div>
+</div></header>
+<div class="wrap" style="padding-top:0">
+  <div class="meta" id="binding" style="margin:0 0 10px"></div>
+  <div class="langs" id="langs"></div>
+</div>
+
+<div class="wrap">
+  <p data-k="k1">Atay'ı kullanarak bu koşulları kabul etmiş olursun. Koşullar değişirse yeni sürüm bu sayfada yayınlanır ve uygulama içinde gösterilir.</p>
+
+  <h2 data-k="k2">1. Yaş ve hesap</h2>
+  <p data-k="k3">Atay 18 yaş ve üzeri içindir. Hesabın telefon numaranla açılır; bir hesap bir kişiye aittir. Yanlış bilgi verilen hesaplar kapatılabilir.</p>
+
+  <h2 data-k="k4">2. Sohbet ve iletişim</h2>
+  <p data-k="k5">Telefon numarası, e-posta, link, sosyal medya hesabı ve açık adres paylaşımı sohbette yasaktır. Bu tür mesajlar gönderilmez, kaydedilir ve tekrarında hesap incelemeye alınır. Sohbet ve buluşma Atay içinde kalır.</p>
+
+  <h3 data-k="k5a">2.1 Aramaların kontrolü</h3>
+  <p data-k="k5b">Sesli ve görüntülü arama, ikiniz arasında onaylanmış bir kafe rezervasyonu olduktan sonra açılır; rezervasyon yokken arama başlatılamaz ve arama düğmesi görünmez. Sesli aramada ilk dakika ücretsizdir, sonraki her dakika 5 altındır; görüntülü aramada ücretsiz dakika yoktur ve başından itibaren dakika başına 10 altın işler. Karşı tarafın ne kazandığı bölüm 2.2'de yazılıdır. Arama kaydedilir: kayıt metne çevrilir ve sohbetteki filtreyle aynı kontrol yapılır (telefon numarası, e-posta, link, sosyal medya hesabı, kullanıcı adı, açık adres, mekân adı). Kontrol bir ihlal bulmazsa kayıt kontrol biter bitmez silinir ve metni saklanmaz; ihlal bulunursa hesap <strong>filtre_call</strong> gerekçesiyle kapatılır ve ses kaydı ile metni <strong>12 ay</strong> saklanır, sonra silinir. Aramayı kabul ederek bu kontrolü kabul etmiş olursun.</p>
+
+  <p data-k="k5d">Sohbet mesajların sunucularımızda saklanır ve yasaklı içerik için otomatik olarak taranır. Biri mesajı şikâyet ettiğinde ya da otomatik kontrol bir işaret verdiğinde, konuşmanın tamamı bir yönetici tarafından okunabilir. Her inceleme kayıt altına alınır: kim, ne zaman, hangi konuşma. Mesajlar uçtan uca şifreli değildir; sohbeti Atay içinde tutmak için sunucuda saklanır.</p>
+
+  <h3 data-k="k5a2">2.2 Doğrulama ve kazanç</h3>
+  <p data-k="k5e">Aramalardan kazanç elde etmek isteyen hesap doğrulanır. Doğrulama için üç belge yüklersin: bir selfie, kimlik ya da ehliyet fotoğrafı ve elektrik, su ya da internet faturası. Fatura kendi adına olmak zorunda değildir; anne ya da babanın adına olabilir. Belgeleri yalnızca sen ve Atay yöneticisi görür, herkese açık bir adreste yayınlanmaz. Karar verilir verilmez selfie, kimlik ve fatura görselleri ile yazdığın kimlik numarası silinir; yalnızca kararın kendisi, tarihi ve ret ise sebebi kalır. Hesabını silersen geriye kalan belgeler de silinir. Doğrulanmayan hesap aramalardan kazanç elde edemez; sohbet, beğeni ve kafe rezervasyonu açık kalır. Sahte belgeyle doğrulama hesabın kapatılmasına yol açar.</p>
+
+  <p data-k="k5f">Kazanç iki yerden gelir: görüntülü arama ve hediye. Görüntülü aramada arayan taraf dakika başına 10 altın öder; bunun %40'ı, yani dakika başına 4 altın, görüntülü aramayı yapan hesabın kazancına yazılır. Sesli aramada arayan taraf ilk dakikadan sonra dakika başına 5 altın öder; bu tutarın tamamı platformda kalır ve karşı tarafa kazanç yazılmaz. Sana gönderilen her hediyenin %30'u kazancına yazılır, kalanı platformda kalır. Kazanç kuruşu kuruşuna hesaplanır, hesabında birikir ve her ayın sonunda banka havalesiyle yalnızca kendi hesabına aktarılır; başka bir hesaba devredilemez. Kazanç, doğrulama tamamlanmadan hiçbir şekilde aktarılmaz.</p>
+
+  <h2 data-k="k6">3. Altın ve hediyeler</h2>
+  <ul>
+    <li data-k="k7">Altın, uygulama içi bir kredidir; nakde çevrilmez, başka hesaba aktarılmaz.</li>
+    <li data-k="k8">Ücretsiz mesaj hakkı bittikten sonra her mesaj 1 altındır. Hediyeler sohbet içinde altınla gönderilir.</li>
+    <li data-k="k9">Sesli ve görüntülü arama altınla ücretlendirilir; ücret aramanın süresine göre düşer.</li>
+    <li data-k="k10">Hediye ve arama altınları, hizmet kullanıldıktan sonra iade edilmez.</li>
+    <li data-k="k10b">Hediye gönderdiğinde ödediğin altının %30'u karşı tarafın kazancına yazılır, kalanı platformda kalır; hediye ayrıca profilin keşfet sıralamasında öne çıkmasına katkı eder.</li>
+  </ul>
+
+  <div class="gold">
+    <h2 data-k="k11">4. Kafe buluşması: altın iadesi</h2>
+    <ul>
+      <li data-k="k12">Kafe buluşması için alınan <strong>200 altın (kişi başı)</strong> rezervasyonun kendisi için alınır; <strong>içecek veya yemek bedeli değildir</strong>. Mekânda yapacağın harcama ayrıdır.</li>
+      <li data-k="k13">Rezervasyon oluşturulduktan sonra bu altınlar <strong>iade edilmez</strong>: taraflardan biri ya da ikisi buluşmaya gitmezse, farklı bir yere gidilirse veya buluşma kullanıcılar tarafından iptal edilirse altın geri yüklenmez.</li>
+      <li data-k="k14">Altın yalnızca iki durumda iade edilir: <strong>sistem rezervasyonu oluşturamazsa</strong> (teknik hata) veya <strong>rezervasyonu Atay kendisi iptal ederse</strong>. İade, aynı altın miktarı olarak hesaba döner.</li>
+      <li data-k="k15">Rezervasyon kodu yalnızca sizinle eşleştiğiniz kişi arasında bir teyittir: iki taraf da aynı kodu görür. Kafe rezervasyonun tarafı değildir, kodu istemez ve doğrulamaz; kod mekânda gösterilmez. Kodun başkasıyla paylaşılması randevunun yapıldığı anlamına gelir ve iade hakkı doğurmaz.</li>
+      <li data-k="k16">Rezervasyon saatinden önce yapılan iptallerde altın iadesi yapılmaz; iptal yalnızca rezervasyonu kapatır.</li>
+    </ul>
+  </div>
+
+  <h2 data-k="k17">5. Atay Gold aboneliği</h2>
+  <p data-k="k18">Gold; sınırsız beğeni, sınırsız geri al, Passport, gizli mod, kimler beğendi listesi, haftada 5 süper beğeni, ayda bir kez 30 dakikalık öne çıkarma ve sınırsız mesaj sağlar. Abonelik Google Play üzerinden alınır ve orada yönetilir; dönem sonunda yenilenmezse Gold avantajları durur. Gold, arama ve hediye altın fiyatlarını değiştirmez.</p>
+
+  <h2 data-k="k19">6. Süper beğeni ve öne çıkarma</h2>
+  <p data-k="k20">Süper beğeni ve öne çıkarma altınla alınabilir. Satın alınan süper beğeni kullanılmadıkça silinmez; Gold üyelerine haftada 5 süper beğeni yenilenir ve toplam 5'i geçmez. Öne çıkarma satın alındığı anda başlar ve 30 dakika sürer; erken kapatma iade doğurmaz.</p>
+
+  <h2 data-k="k21">7. Davranış kuralları</h2>
+  <p data-k="k22">Hakaret, tehdit, taciz, reşit olmayanlarla iletişim, ticari reklam ve dolandırıcılık yasaktır. Şikâyet edilen hesaplar incelenir; gerekirse kalıcı olarak kapatılır.</p>
+
+  <h2 data-k="k23">8. Veriler ve hesabın silinmesi</h2>
+  <p data-k="k24">Profilini ve fotoğraflarını istediğin zaman silebilirsin. Hesabını sildiğinde profil bilgilerin kaldırılır; yasal olarak saklanması gereken satın alma kayıtları hesap bağlantısı olmadan tutulur.</p>
+
+  <h2 data-k="k25">9. Sorumluluk</h2>
+  <p data-k="k26">Atay, kullanıcılar arasındaki buluşmaların içeriğinden sorumlu değildir. Buluşma yerine gitmeden önce kendi güvenliğini gözetmeni öneririz. Teknik kesintilerde hizmeti sağlamak için makul çabayı gösteririz.</p>
+
+  <h2 data-k="k27">10. İletişim</h2>
+  <p data-k="k28">Sorular için uygulama içindeki <strong>Verilerim ve KVKK</strong> ekranını kullanabilirsin.</p>
+
+<script type="module" src="/terms-lang.js"></script>
+</body>
+</html>

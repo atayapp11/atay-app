@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: atay
+    runtime: docker
+    plan: free
+    envVars:
+      - key: APP_SECRET
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: OTP_DEV
+        value: "1"
+      # Demo people and chats on an empty database. Remove before real users.
+      - key: SEED_DEMO
+        value: "1"
+      - key: DATA_DIR
+        value: /data

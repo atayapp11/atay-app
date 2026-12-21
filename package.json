@@ -1,0 +1,14 @@
+{
+  "name": "atay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Atay - kahve ve tanisma uygulamasi (v1)",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "OTP_DEV=1 ALLOW_SANDBOX=1 node --no-warnings src/server.js",
+    "smoke": "node --no-warnings test/smoke.mjs"
+  },
+  "dependencies": {}
+}

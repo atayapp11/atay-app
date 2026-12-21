@@ -1,0 +1,530 @@
+/* Atay — design tokens. The skin is swappable: change these values, nothing else. */
+:root {
+  --bg: #FFFCF7;
+  --surface: #FFFFFF;
+  --surface-2: #FDF3E7;
+  --ink: #2A1F19;
+  --muted: #7D6E60;
+  --line: #F2E6D6;
+  --brand: #CFB49C;
+  --brand-hi: #DCC6B2;
+  --brand-lo: #C0A088;
+  --brand-ink: #2E1C10;
+  --brand-text: #6B4A32;
+  /* Atay Gold: light glossy gold, kept apart from the cream brand ramp */
+  --gold-hi: #FBEBC8;
+  --gold: #F0D9A4;
+  --gold-lo: #DFBE7C;
+  --gold-ink: #4A3410;
+  --accent: #E9A85C;
+  --accent-hi: #F8CE8B;
+  --accent-soft: #FDEDD6;
+  --pass-hi: #FFD2C8;
+  --pass: #F4837A;
+  --pass-lo: #DE574E;
+  --pass-ink: #A5281F;
+  --chat-hi: #A9D39C;
+  --chat: #6BA46B;
+  --chat-lo: #477A4B;
+  --chat-ink: #FFFDF6;
+  --heart-hi: #FFD6CE;
+  --heart: #F09A9A;
+  --heart-lo: #DE6E76;
+  --heart-ink: #B5343F;
+  --hello-hi: #B7DCAB;
+  --hello: #5F9A63;
+  --hello-lo: #477A4B;
+  --hello-ink: #FFFDF6;
+  /* surface gloss: the same light as the buttons, dialled way down for big surfaces */
+  --surface-top: color-mix(in srgb, var(--surface) 88%, #FFFFFF);
+  --surface-grad: linear-gradient(180deg, var(--surface-top) 0%, color-mix(in srgb, var(--surface) 96%, var(--accent-soft)) 40%, color-mix(in srgb, var(--surface) 83%, var(--accent-soft)) 100%);
+  --surface-rim: inset 0 2px 0 rgba(255, 255, 255, 1), inset 0 1px 1px rgba(255, 255, 255, .9), inset 0 -10px 18px rgba(150, 96, 61, .045);
+  --warm-shadow: 0 14px 30px rgba(150, 96, 61, .13), 0 3px 8px rgba(150, 96, 61, .07);
+  --bg-grad: linear-gradient(180deg, color-mix(in srgb, var(--bg) 96%, #FFFFFF) 0%, var(--bg) 34%, color-mix(in srgb, var(--bg) 91%, var(--accent-soft)) 100%);
+  --sheen: rgba(255, 255, 255, .46);
+  --glow: 0 12px 26px rgba(150, 96, 61, .28), 0 3px 8px rgba(150, 96, 61, .18);
+  --danger: #C0503E;
+  --ok: #4E8C6A;
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 0 14px 34px rgba(122, 74, 46, .12);
+  --shadow-sm: 0 3px 10px rgba(122, 74, 46, .07);
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --tab-h: 62px;
+}
+[data-skin="gece"] { --pass-hi:#F6B3AC; --pass:#D57B75; --pass-lo:#A95049; --pass-ink:#2A0E0B; --chat-hi:#9ACB90; --chat:#6FA46E; --chat-lo:#4C7F52; --chat-ink:#0F1A11; --heart-hi:#F3B4AE; --heart:#D2777C; --heart-lo:#A64C55; --heart-ink:#2A0E12; --bg:#171310; --surface:#221B16; --surface-2:#2C231D; --ink:#F6EEE6; --muted:#A9998C; --line:#372C24; --brand:#EBD5BF; --brand-hi:#F7EBDC; --brand-lo:#D3BBA2; --brand-ink:#241A12; --brand-text:#E7D3BF; --gold-hi:#F7EBD2; --gold:#EBD8AC; --gold-lo:#D6BE86; --gold-ink:#2A1E0A; --accent:#D8A46F; --accent-hi:#EFC596; --accent-soft:#3A2C22; --sheen: rgba(255,255,255,.5); --surface-rim: inset 0 2px 0 rgba(255,255,255,.13), inset 0 -10px 18px rgba(0,0,0,.18); --warm-shadow: 0 14px 30px rgba(0,0,0,.5), 0 3px 8px rgba(0,0,0,.3); --glow: 0 12px 26px rgba(0,0,0,.5), 0 3px 8px rgba(0,0,0,.3); }
+[data-skin="yesil"] { --pass-hi:#FFD2C8; --pass:#F4837A; --pass-lo:#DE574E; --pass-ink:#A5281F; --chat-hi:#A9D39C; --chat:#6BA46B; --chat-lo:#477A4B; --chat-ink:#FFFDF6; --heart-hi:#FFD6CE; --heart:#F09A9A; --heart-lo:#DE6E76; --heart-ink:#B5343F; --bg:#F8FBF5; --surface:#FFFFFF; --surface-2:#EDF4E8; --ink:#1D2A21; --muted:#78897D; --line:#DEE8D8; --brand:#8FB39A; --brand-hi:#A6C4AE; --brand-lo:#7BA487; --brand-ink:#0F1F15; --brand-text:#2C4A36; --muted:#647468; --gold-hi:#F3E6C6; --gold:#E7D2A2; --gold-lo:#D2B77E; --gold-ink:#3E2C0E; --accent:#7FAF76; --accent-hi:#A6CE9C; --accent-soft:#E6F2DF; --sheen: rgba(255,255,255,.46); --glow: 0 12px 26px rgba(76,124,90,.28), 0 3px 8px rgba(76,124,90,.2); --surface-rim: inset 0 2px 0 rgba(255,255,255,1), inset 0 -10px 18px rgba(62,107,76,.05); --warm-shadow: 0 14px 30px rgba(62,107,76,.12), 0 3px 8px rgba(62,107,76,.06); }
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg-grad); background-attachment: fixed; color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.45; overscroll-behavior-y: none; }
+.app { max-width: 520px; margin: 0 auto; min-height: 100%; padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); position: relative; }
+.app.no-tabs { padding-bottom: 0; }
+h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -.01em; }
+h1 { font-size: 26px; } h2 { font-size: 20px; } h3 { font-size: 17px; }
+p { margin: 0; }
+.muted { color: var(--muted); font-size: 14px; }
+.tiny { font-size: 12.5px; }
+.splash { display: grid; place-items: center; gap: 8px; height: 100vh; }
+.logo { font-size: 40px; font-weight: 800; letter-spacing: -.03em; color: var(--brand-text); }
+
+/* layout */
+.screen { padding: 18px 18px 24px; }
+.topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 12px; padding: 12px 16px calc(12px + env(safe-area-inset-top)); background: linear-gradient(180deg, color-mix(in srgb, var(--surface-top) 94%, transparent) 0%, color-mix(in srgb, var(--bg) 86%, transparent) 62%, color-mix(in srgb, var(--bg) 80%, var(--accent-soft)) 100%); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); box-shadow: inset 0 2px 0 rgba(255,255,255,.95), 0 8px 18px rgba(150,96,61,.08); }
+.topbar h1 { font-size: 19px; }
+.topbar .spacer { flex: 1; }
+.stack { display: grid; gap: 12px; }
+.stack-lg { display: grid; gap: 20px; }
+.row { display: flex; align-items: center; gap: 10px; }
+.row.between { justify-content: space-between; }
+.center { text-align: center; }
+.card { background: var(--surface-grad); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; box-shadow: var(--surface-rim), inset 0 -14px 24px rgba(150,96,61,.028), var(--warm-shadow); }
+
+/* buttons */
+button { font: inherit; color: inherit; }
+.btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 50px; padding: 0 18px; border: 0; border-radius: 999px; background: linear-gradient(180deg, var(--brand-hi) 0%, var(--brand) 50%, var(--brand-lo) 100%); color: var(--brand-ink); font-weight: 650; font-size: 16px; cursor: pointer; text-shadow: 0 1px 1px rgba(0,0,0,.16); box-shadow: inset 0 2px 0 rgba(255,255,255,.62), inset 0 1px 1px rgba(255,255,255,.4), inset 0 -4px 10px rgba(0,0,0,.16), var(--glow); transition: transform .08s ease, opacity .15s ease, box-shadow .15s ease; }
+.btn::before { content: ""; position: absolute; left: 3px; right: 3px; top: 2px; height: 54%; background: linear-gradient(180deg, var(--sheen) 0%, rgba(255,255,255,.20) 42%, rgba(255,255,255,.05) 74%, rgba(255,255,255,0) 100%); border-radius: 999px; pointer-events: none; }
+.btn::after { content: ""; position: absolute; left: 8%; right: 8%; bottom: 4px; height: 34%; background: linear-gradient(0deg, rgba(0,0,0,.14), rgba(0,0,0,0)); border-radius: 999px; pointer-events: none; }
+.btn:active { transform: scale(.985); }
+.btn[disabled] { opacity: .5; pointer-events: none; }
+.btn.secondary { background: linear-gradient(180deg, var(--surface) 0%, var(--surface-2) 100%); color: var(--ink); border: 1px solid var(--line); text-shadow: none; box-shadow: inset 0 2px 0 rgba(255,255,255,.95), inset 0 -2px 6px rgba(122,74,46,.06), 0 6px 14px rgba(122,74,46,.10); }
+.btn.secondary::after { display: none; }
+.btn.ghost { background: linear-gradient(180deg, var(--surface) 0%, color-mix(in srgb, var(--surface) 92%, var(--accent-soft)) 100%); color: var(--ink); border: 1px solid var(--line); box-shadow: inset 0 2px 0 rgba(255,255,255,.95), inset 0 -3px 8px rgba(122,74,46,.05), 0 4px 10px rgba(122,74,46,.06); }
+.btn.ghost::before, .btn.ghost::after { display: none; }
+.btn.danger { background: linear-gradient(180deg, color-mix(in srgb, var(--danger) 74%, #fff) 0%, var(--danger) 52%, color-mix(in srgb, var(--danger) 82%, #000) 100%); color: #fff; box-shadow: inset 0 2px 0 rgba(255,255,255,.5), inset 0 -4px 10px rgba(0,0,0,.14), 0 10px 22px rgba(192,80,62,.30); }
+.btn.sm { min-height: 40px; font-size: 14px; width: auto; padding: 0 14px; }
+/* the inner shadow reads as a hard edge on a small button, so small ones keep only the sheen */
+.btn.sm::after { display: none; }
+/* coloured glossy header buttons: calls in the green, the menu in the brown */
+.icon-btn.g, .icon-btn.b { position: relative; overflow: hidden; }
+.icon-btn.g { color: #FFFDF6; border-color: var(--hello-lo); background: linear-gradient(180deg, var(--hello-hi) 0%, var(--hello) 50%, var(--hello-lo) 100%); box-shadow: inset 0 2px 0 rgba(255,255,255,.65), inset 0 -4px 9px rgba(0,0,0,.14), 0 8px 16px rgba(71,122,75,.30), 0 2px 5px rgba(71,122,75,.20); }
+.icon-btn.b { color: var(--brand-ink); border-color: var(--brand-lo); background: linear-gradient(180deg, var(--brand-hi) 0%, var(--brand) 50%, var(--brand-lo) 100%); box-shadow: inset 0 2px 0 rgba(255,255,255,.6), inset 0 -4px 9px rgba(0,0,0,.14), 0 8px 16px rgba(150,96,61,.26), 0 2px 5px rgba(150,96,61,.18); }
+.icon-btn.g::before, .icon-btn.b::before { content: ""; position: absolute; left: 3px; right: 3px; top: 2px; height: 48%; border-radius: 999px; background: linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0)); pointer-events: none; }
+.icon-btn.g svg, .icon-btn.b svg { position: relative; z-index: 1; filter: drop-shadow(0 1px 1px rgba(0,0,0,.26)); }
+.icon-btn { width: 44px; height: 44px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-grad); box-shadow: var(--surface-rim), 0 5px 12px rgba(150,96,61,.08); display: grid; place-items: center; font-size: 18px; cursor: pointer; }
+
+/* forms */
+.field { display: grid; gap: 6px; }
+.field > label { font-size: 13.5px; font-weight: 600; color: var(--muted); }
+input, textarea, select { font: inherit; width: 100%; min-height: 50px; padding: 12px 14px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+textarea { min-height: 96px; resize: vertical; }
+input:focus, textarea:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.check { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; }
+.check input { width: 22px; height: 22px; min-height: 0; margin-top: 1px; flex: none; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill { padding: 9px 14px; border-radius: 999px; border: 1px solid var(--line); background: linear-gradient(180deg, #FFFFFF, color-mix(in srgb, var(--surface) 86%, var(--accent-soft))); font-size: 14px; cursor: pointer; box-shadow: inset 0 1px 0 rgba(255,255,255,.8); }
+.pill[aria-pressed="true"] { position: relative; overflow: hidden; background: linear-gradient(180deg, var(--brand-hi) 0%, var(--brand) 56%, var(--brand-lo) 100%); color: var(--brand-ink); border-color: var(--brand-lo); box-shadow: inset 0 2px 0 rgba(255,255,255,.55), inset 0 -3px 7px rgba(0,0,0,.14), 0 6px 14px rgba(150,96,61,.20); }
+
+/* tabs */
+.tabbar { position: fixed; bottom: 0; left: 0; right: 0; z-index: 30; height: calc(var(--tab-h) + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); display: flex; background: var(--surface-grad); border-top: 1px solid var(--line); box-shadow: inset 0 1px 0 rgba(255,255,255,.85), 0 -10px 22px rgba(150,96,61,.07); }
+.tabbar .tab { flex: 1; display: grid; place-items: center; gap: 2px; background: none; border: 0; font-size: 11px; color: var(--muted); cursor: pointer; position: relative; }
+.tabbar .tab b { display: grid; place-items: center; height: 26px; position: relative; }
+.tabbar .tab[aria-current="page"] { color: var(--brand-text); font-weight: 650; }
+/* tab bar: all four tabs carry a glossy colour capsule all the time.
+   The open tab is the deeper, more prominent version of the same colour and a heavier label;
+   the gloss itself never switches off. Altın's capsule is gold and wraps his own coin art untouched. */
+.tabbar .tab-discover { --t-hi: #F5C48D; --t: #D98F4E; --t-lo: #A75F2C; --t-ink: #FFFDF7; --t-glow: rgba(172, 101, 49, .34); }
+.tabbar .tab-matches  { --t-hi: #A9D39C; --t: #6BA46B; --t-lo: #43754A; --t-ink: #FFFDF6; --t-glow: rgba(71, 122, 75, .34); }
+.tabbar .tab-coins    { --t-hi: #FCE9B8; --t: #E3B552; --t-lo: #A87A22; --t-ink: #4A2E14; --t-glow: rgba(168, 122, 34, .32); }
+.tabbar .tab-me       { --t-hi: #D6ABC9; --t: #A874A0; --t-lo: #774A72; --t-ink: #FFFDF6; --t-glow: rgba(126, 81, 121, .34); }
+
+/* closed state: same pill, lighter pastel of its colour, softer depth */
+.tabbar .tab b {
+  width: 46px; height: 34px; border-radius: 999px; overflow: hidden; position: relative;
+  background: linear-gradient(180deg,
+    color-mix(in srgb, var(--t-hi) 66%, #FFFDF8) 0%,
+    color-mix(in srgb, var(--t) 64%, #FFFDF8) 52%,
+    color-mix(in srgb, var(--t-lo) 60%, #FFFDF8) 100%);
+  color: var(--t-lo);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.85), inset 0 -3px 7px rgba(0,0,0,.07), 0 3px 8px rgba(120,90,60,.10);
+}
+.tabbar .tab b::before {
+  content: ""; position: absolute; left: 3px; right: 3px; top: 2px; height: 52%; border-radius: 999px;
+  background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,.14) 55%, rgba(255,255,255,0));
+  pointer-events: none;
+}
+.tabbar .tab b svg, .tabbar .tab b img { position: relative; z-index: 1; filter: drop-shadow(0 1px 1px rgba(60,40,20,.22)); }
+.tabbar .tab { color: color-mix(in srgb, var(--t-lo) 82%, var(--muted)); font-weight: 500; }
+
+/* open state: deeper colour, stronger glow, heavier label */
+.tabbar .tab[aria-current="page"] b {
+  background: linear-gradient(180deg, var(--t-hi) 0%, var(--t) 50%, var(--t-lo) 100%);
+  color: var(--t-ink);
+  box-shadow: inset 0 2px 0 rgba(255,255,255,.7), inset 0 -4px 9px rgba(0,0,0,.16), 0 7px 15px var(--t-glow), 0 2px 5px var(--t-glow);
+}
+.tabbar .tab[aria-current="page"] b::before {
+  background: linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,.12) 55%, rgba(255,255,255,0));
+}
+.tabbar .tab[aria-current="page"] { color: var(--t-lo); font-weight: 700; }
+/* on the dark theme the capsule keeps its colour, so the label is lifted toward the text colour
+   instead of sitting in a dark hue on a dark bar */
+[data-theme="gece"] .tabbar .tab { color: color-mix(in srgb, var(--t) 52%, #F3E7D8); }
+[data-theme="gece"] .tabbar .tab[aria-current="page"] { color: color-mix(in srgb, var(--t) 42%, #FFF6EA); }
+
+/* Altın and Keşfet carry their own 3D art, untouched: the capsule is what gets the colour */
+.tabbar .tab b img.tab-art { width: 24px; height: 24px; object-fit: contain; display: block; }
+
+/* discover */
+.deck { position: relative; height: min(66vh, 540px); margin-top: 6px; }
+.swipe-card { position: absolute; inset: 0; border-radius: 26px; overflow: hidden; background: linear-gradient(180deg, var(--surface-top), var(--surface-2)); box-shadow: var(--shadow), inset 0 1px 0 rgba(255,255,255,.8); border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: flex-end; touch-action: pan-y; transition: transform .28s cubic-bezier(.2,.8,.2,1), opacity .28s; }
+.swipe-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.swipe-card .ph { position: absolute; inset: 0; display: grid; place-items: center; font-size: 64px; background: linear-gradient(160deg, var(--accent-soft), var(--surface-2)); }
+.swipe-card .grad { position: absolute; inset: 0; background: linear-gradient(to top, rgba(18,12,9,.86) 0%, rgba(18,12,9,.25) 42%, rgba(18,12,9,0) 70%); }
+.swipe-card .info { position: relative; padding: 18px; color: #fff; }
+.swipe-card .info h2 { font-size: 24px; color: #fff; }
+.swipe-card .info .dist { display: inline-flex; align-items: center; gap: 6px; margin: 6px 0 8px; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,.18); font-size: 13px; }
+.swipe-card .info .bio { font-size: 14.5px; opacity: .93; max-height: 3.6em; overflow: hidden; }
+.swipe-card .badge { position: absolute; top: 16px; left: 16px; padding: 6px 12px; border-radius: 999px; font-weight: 800; font-size: 13px; letter-spacing: .08em; opacity: 0; transition: opacity .12s; }
+.swipe-card .badge.like { background: var(--ok); color: #fff; }
+.swipe-card .badge.nope { background: var(--danger); color: #fff; }
+.deck-actions { display: flex; justify-content: center; gap: 18px; margin-top: 18px; }
+.deck-actions button { width: 64px; height: 64px; border-radius: 999px; border: 1px solid var(--line); background: linear-gradient(180deg, #FFFFFF, var(--surface-2)); display: grid; place-items: center; box-shadow: inset 0 2px 0 rgba(255,255,255,.95), 0 6px 14px rgba(122,74,46,.10); cursor: pointer; }
+/* middle button: the warm brand gloss, so the trio reads as one family */
+.deck-actions .hello { position: relative; overflow: hidden; color: var(--hello-ink); background: linear-gradient(180deg, var(--hello-hi) 0%, var(--hello) 50%, var(--hello-lo) 100%); border-color: var(--hello-lo); box-shadow: inset 0 3px 0 rgba(255,255,255,.65), inset 0 1px 2px rgba(255,255,255,.5), inset 0 -7px 14px rgba(0,0,0,.16), 0 14px 28px rgba(71,122,75,.34), 0 3px 9px rgba(71,122,75,.24); }
+.deck-actions .hello::before { content: ""; position: absolute; left: 4px; right: 4px; top: 3px; height: 50%; border-radius: 999px; background: linear-gradient(180deg, var(--sheen), rgba(255,255,255,.06) 70%, rgba(255,255,255,0)); pointer-events: none; }
+.deck-actions .hello svg { position: relative; z-index: 1; stroke-width: 2.5; filter: drop-shadow(0 1px 1px rgba(0,0,0,.28)); }
+
+.deck-actions .no { position: relative; overflow: hidden; color: var(--pass-ink); background: linear-gradient(180deg, var(--pass-hi) 0%, var(--pass) 48%, var(--pass-lo) 100%); border-color: color-mix(in srgb, var(--pass) 70%, #fff); box-shadow: inset 0 3px 0 rgba(255,255,255,.85), inset 0 1px 2px rgba(255,255,255,.6), inset 0 -7px 14px rgba(180,60,50,.20), 0 14px 28px rgba(222,87,78,.36), 0 3px 9px rgba(222,87,78,.24); }
+.deck-actions .no::before { content: ""; position: absolute; left: 4px; right: 4px; top: 3px; height: 50%; border-radius: 999px; background: linear-gradient(180deg, rgba(255,255,255,.62), rgba(255,255,255,.06) 70%, rgba(255,255,255,0)); pointer-events: none; }
+.deck-actions .no svg { position: relative; z-index: 1; filter: drop-shadow(0 1px 1px rgba(120,25,20,.28)); }
+.deck-actions .yes { position: relative; overflow: hidden; background: linear-gradient(180deg, var(--heart-hi) 0%, var(--heart) 48%, var(--heart-lo) 100%); color: var(--heart-ink); border-color: color-mix(in srgb, var(--heart) 70%, #fff); box-shadow: inset 0 3px 0 rgba(255,255,255,.85), inset 0 1px 2px rgba(255,255,255,.6), inset 0 -7px 14px rgba(190,70,84,.20), 0 14px 28px rgba(222,110,118,.38), 0 3px 9px rgba(222,110,118,.26); }
+.deck-actions .yes::before { content: ""; position: absolute; left: 4px; right: 4px; top: 3px; height: 50%; border-radius: 999px; background: linear-gradient(180deg, rgba(255,255,255,.62), rgba(255,255,255,.06) 70%, rgba(255,255,255,0)); pointer-events: none; }
+.deck-actions .yes svg { position: relative; z-index: 1; filter: drop-shadow(0 1px 1px rgba(120,30,40,.28)); }
+.super-row { display: flex; justify-content: center; margin-top: 14px; }
+.super-btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 7px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--gold-lo); background: linear-gradient(180deg, var(--gold-hi) 0%, var(--gold) 55%, var(--gold-lo) 100%); color: var(--gold-ink); font-weight: 650; font-size: 14px; cursor: pointer; box-shadow: inset 0 2px 0 rgba(255,255,255,.62), inset 0 -4px 9px rgba(0,0,0,.12), 0 10px 20px rgba(120,84,58,.24); }
+.super-btn::before { content: ""; position: absolute; left: 3px; right: 3px; top: 2px; height: 48%; border-radius: 999px; background: linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0)); pointer-events: none; }
+.super-btn svg, .super-btn span { position: relative; z-index: 1; }
+.super-btn .n { font-size: 12.5px; opacity: .8; }
+.gold-hero { position: relative; overflow: hidden; border-radius: var(--radius); padding: 16px; background: linear-gradient(180deg, var(--gold-hi) 0%, var(--gold) 58%, var(--gold-lo) 100%); color: var(--gold-ink); box-shadow: inset 0 2px 0 rgba(255,255,255,.6), 0 12px 26px rgba(120,84,58,.22); }
+.gold-hero::before { content: ""; position: absolute; left: 3px; right: 3px; top: 2px; height: 46%; border-radius: var(--radius); background: linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0)); pointer-events: none; }
+.gold-hero .gh-top { display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 700; position: relative; z-index: 1; }
+.gold-hero .gh-pill { margin-left: auto; font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: rgba(255,255,255,.72); color: var(--gold-ink); }
+.gold-hero .muted, .gold-hero .tiny { position: relative; z-index: 1; color: var(--gold-ink); opacity: .86; }
+.gold-star { color: var(--gold-lo); display: inline-flex; }
+.price-g { padding: 4px 11px; border-radius: 999px; border: 1px solid var(--gold-lo); background: linear-gradient(180deg, var(--gold-hi), var(--gold) 60%, var(--gold-lo)); color: var(--gold-ink); font-weight: 700; font-size: 14px; box-shadow: inset 0 1px 0 rgba(255,255,255,.7); }
+.perk { display: flex; align-items: center; gap: 9px; font-size: 14.5px; }
+.perk svg { color: var(--ok); flex: none; }
+.empty { display: grid; gap: 10px; place-items: center; padding: 46px 20px; text-align: center; color: var(--muted); }
+
+/* one gloss for every button-like surface: same sheen as the Keşfet action buttons */
+.pill, .pack, .gift, .chat-bar .gift-btn, .coin-chip { position: relative; overflow: hidden; }
+.pill::before, .pack::before, .gift::before, .chat-bar .gift-btn::before, .coin-chip::before {
+  content: ""; position: absolute; left: 3px; right: 3px; top: 2px; height: 46%;
+  border-radius: inherit; pointer-events: none;
+  background: linear-gradient(180deg, rgba(255,255,255,.55) 0%, rgba(255,255,255,.12) 58%, rgba(255,255,255,0) 100%);
+}
+.pill > *, .pack > *, .gift > *, .chat-bar .gift-btn > *, .coin-chip > * { position: relative; z-index: 1; }
+.pill { box-shadow: inset 0 2px 0 rgba(255,255,255,.9), inset 0 -3px 7px rgba(122,74,46,.05), 0 3px 8px rgba(122,74,46,.06); }
+.pack, .gift { box-shadow: var(--surface-rim), 0 8px 18px rgba(150,96,61,.08), 0 2px 5px rgba(150,96,61,.05); }
+.icon-btn:not(.b):not(.g) { position: relative; overflow: hidden; }
+.icon-btn:not(.b):not(.g)::before {
+  content: ""; position: absolute; left: 3px; right: 3px; top: 2px; height: 46%;
+  border-radius: 999px; pointer-events: none;
+  background: linear-gradient(180deg, rgba(255,255,255,.7) 0%, rgba(255,255,255,.15) 60%, rgba(255,255,255,0) 100%);
+}
+.icon-btn:not(.b):not(.g) svg { position: relative; z-index: 1; }
+.btn.secondary { position: relative; overflow: hidden; }
+.btn.secondary::before { background: linear-gradient(180deg, rgba(255,255,255,.8) 0%, rgba(255,255,255,.2) 45%, rgba(255,255,255,0) 100%); }
+.chat-bar .gift-btn { box-shadow: inset 0 2px 0 rgba(255,255,255,.9), inset 0 -3px 8px rgba(122,74,46,.05), 0 5px 12px rgba(122,74,46,.08); }
+
+/* lists */
+.list { display: grid; gap: 10px; }
+.item { display: flex; gap: 12px; align-items: center; padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); cursor: pointer; text-align: left; width: 100%; }
+.avatar { width: 52px; height: 52px; border-radius: 999px; object-fit: cover; background: var(--accent-soft); flex: none; display: grid; place-items: center; font-size: 22px; overflow: hidden; }
+.avatar.lg { width: 84px; height: 84px; }
+.item .body { min-width: 0; flex: 1; }
+.item .body .name { display: block; font-weight: 650; }
+.item .body .preview { display: block; font-size: 13.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.unread { min-width: 20px; height: 20px; border-radius: 999px; background: var(--danger); color: #fff; font-size: 11.5px; display: grid; place-items: center; padding: 0 6px; }
+
+/* chat */
+.chat { display: flex; flex-direction: column; gap: 8px; padding: 16px; }
+.warnbar { display: flex; gap: 10px; align-items: flex-start; margin: 12px 16px 0; padding: 11px 12px; border-radius: 14px; background: color-mix(in srgb, var(--danger) 12%, var(--surface)); border: 1px solid color-mix(in srgb, var(--danger) 34%, var(--line)); box-shadow: inset 0 2px 0 rgba(255,255,255,.7), 0 6px 14px rgba(192,80,62,.12); }
+.warnbar .wi { color: var(--danger); flex: none; margin-top: 1px; }
+.warnbar .wt { flex: 1; font-size: 13.5px; line-height: 1.4; }
+.warnbar .wt b { color: var(--danger); }
+.warnbar .icon-btn { width: 30px; height: 30px; flex: none; }
+.formerr { padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--danger) 12%, var(--surface)); border: 1px solid color-mix(in srgb, var(--danger) 32%, var(--line)); font-size: 13.5px; line-height: 1.4; }
+.formerr b { color: var(--danger); }
+.bubble { max-width: 78%; padding: 10px 14px; border-radius: 18px; font-size: 15px; word-break: break-word; }
+.bubble.me { align-self: flex-end; background: linear-gradient(180deg, var(--brand) 0%, var(--brand) 62%, color-mix(in srgb, var(--brand) 62%, var(--brand-lo)) 100%); color: var(--brand-ink); border: 1px solid rgba(120,84,58,.30); border-bottom-right-radius: 6px; box-shadow: inset 0 2px 0 rgba(255,255,255,.5), inset 0 1px 1px rgba(255,255,255,.32), 0 6px 16px rgba(120,84,58,.22); }
+.bubble.them { align-self: flex-start; background: var(--surface-grad); border: 1px solid var(--line); border-bottom-left-radius: 6px; box-shadow: var(--surface-rim), 0 5px 12px rgba(150,96,61,.06); }
+.bubble.gift { font-size: 17px; }
+.bubble .time { display: block; font-size: 10.5px; opacity: .6; margin-top: 3px; }
+.chat-bar { position: fixed; bottom: 0; left: 0; right: 0; z-index: 25; display: flex; gap: 8px; align-items: flex-end; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--line); max-width: 520px; margin: 0 auto; }
+.chat-bar textarea { min-height: 46px; max-height: 120px; border-radius: 22px; padding: 11px 16px; line-height: 1.35; }
+.chat-bar .gift-btn, .chat-bar .send { width: 46px; height: 46px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); display: grid; place-items: center; flex: none; cursor: pointer; }
+.chat-bar .send { position: relative; overflow: hidden; background: linear-gradient(180deg, var(--brand-hi) 0%, var(--brand) 50%, var(--brand-lo) 100%); color: var(--brand-ink); border-color: var(--brand-lo); box-shadow: inset 0 2px 0 rgba(255,255,255,.58), inset 0 -4px 9px rgba(0,0,0,.16), 0 8px 16px rgba(150,96,61,.26); }
+.chat-bar .send::before { content: ""; position: absolute; left: 3px; right: 3px; top: 2px; height: 48%; border-radius: 999px; background: linear-gradient(180deg, var(--sheen), rgba(255,255,255,0)); pointer-events: none; }
+.chat-bar .send svg { position: relative; z-index: 1; filter: drop-shadow(0 1px 1px rgba(0,0,0,.25)); }
+.counter { display: flex; align-items: center; gap: 10px; margin: 0 16px; padding: 10px 14px; border-radius: var(--radius-sm); background: linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 78%, #FFFFFF) 0%, var(--accent-soft) 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 5px 12px rgba(150,96,61,.06); font-size: 13.5px; }
+.counter b { font-weight: 700; }
+
+/* sheets */
+.scrim { position: fixed; inset: 0; z-index: 40; background: rgba(24,16,12,.5); display: flex; align-items: flex-end; justify-content: center; }
+.sheet { width: 100%; max-width: 520px; max-height: 88vh; overflow: auto; background: var(--surface-grad); box-shadow: 0 -16px 36px rgba(150,96,61,.18), inset 0 2px 0 rgba(255,255,255,1), inset 0 -12px 20px rgba(150,96,61,.04); border-radius: 22px 22px 0 0; padding: 18px 18px calc(20px + env(safe-area-inset-bottom)); display: grid; gap: 14px; animation: up .22s ease; }
+@keyframes up { from { transform: translateY(18px); opacity: .6 } }
+.sheet .grab { width: 42px; height: 4px; border-radius: 999px; background: var(--line); margin: 0 auto 4px; }
+.sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.gift-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.gift { display: grid; place-items: center; gap: 4px; padding: 12px 6px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--surface-grad); box-shadow: var(--surface-rim), 0 6px 14px rgba(150,96,61,.06); cursor: pointer; }
+.gift .e { font-size: 28px; }
+.gift .c { font-size: 12.5px; color: var(--muted); }
+.gift .c.on { color: var(--brand-text); font-weight: 700; }
+.pack { display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--surface-grad); box-shadow: var(--surface-rim), 0 6px 14px rgba(150,96,61,.06); cursor: pointer; width: 100%; text-align: left; }
+.pack .coins { font-weight: 750; }
+.pack .price { margin-left: auto; font-weight: 650; }
+.bonus { font-size: 11.5px; background: var(--ok); color: #fff; padding: 2px 7px; border-radius: 999px; }
+
+/* misc */
+.coin-ico { display: inline-block; vertical-align: -0.2em; }
+.coin-chip .coin-ico { filter: drop-shadow(0 1px 1px rgba(120,80,20,.35)); }
+/* chip background lightened so his gold coin reads as the only metal on it */
+.coin-chip { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: linear-gradient(180deg, #FFFBF2 0%, #FFF2DA 62%, #F7E3BE 100%); color: #4A2E14; font-weight: 700; font-size: 14px; cursor: pointer; border: 1px solid color-mix(in srgb, var(--accent) 75%, #C08A3E); box-shadow: inset 0 1px 0 rgba(255,255,255,.6), 0 4px 10px rgba(233,168,92,.28); }
+.coin-chip::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 48%; background: linear-gradient(180deg, rgba(255,255,255,.45), rgba(255,255,255,0)); pointer-events: none; }
+.toast-root { position: fixed; left: 0; right: 0; bottom: calc(var(--tab-h) + 18px); z-index: 60; display: grid; gap: 8px; justify-items: center; pointer-events: none; }
+.toast { background: var(--ink); color: var(--bg); padding: 11px 16px; border-radius: 999px; font-size: 14px; box-shadow: var(--shadow); animation: up .2s ease; }
+.banner { padding: 12px 14px; border-radius: var(--radius-sm); font-size: 14px; }
+.banner.warn { background: var(--accent-soft); }
+.banner.err { background: color-mix(in srgb, var(--danger) 14%, var(--surface)); color: var(--danger); }
+.badge18 { display: inline-block; padding: 2px 7px; border-radius: 6px; border: 1.5px solid currentColor; font-size: 11px; font-weight: 800; }
+.steps { display: flex; gap: 6px; margin-bottom: 4px; }
+.steps i { height: 4px; flex: 1; border-radius: 999px; background: var(--line); }
+.steps i.on { background: linear-gradient(180deg, var(--brand-hi), var(--brand) 70%, var(--brand-lo)); }
+.photo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.photo-slot { aspect-ratio: 3/4; border-radius: var(--radius-sm); border: 1.5px dashed color-mix(in srgb, var(--accent) 45%, var(--line)); display: grid; place-items: center; color: var(--muted); font-size: 13px; background: linear-gradient(180deg, #FFFFFF, var(--surface-2)); overflow: hidden; position: relative; cursor: pointer; }
+.photo-slot img { width: 100%; height: 100%; object-fit: cover; }
+.photo-slot .x { position: absolute; top: 4px; right: 4px; width: 24px; height: 24px; border-radius: 999px; background: rgba(0,0,0,.55); color: #fff; border: 0; font-size: 13px; }
+.match-pop { text-align: center; display: grid; gap: 12px; place-items: center; }
+.match-pop .pair { display: flex; gap: 10px; align-items: center; }
+.hr { height: 1px; background: var(--line); margin: 4px 0; }
+.kv { display: flex; justify-content: space-between; gap: 12px; font-size: 14.5px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.kv:last-child { border-bottom: 0; }
+@media (min-width: 560px) { .deck { height: 560px; } }
+
+/* calls */
+#call-layer { position: fixed; inset: 0; z-index: 80; background: #1b120d; }
+.atay-frame #call-layer { position: absolute; }
+.call-screen { height: 100%; display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: 42px 20px calc(32px + env(safe-area-inset-bottom)); color: #FBF6EF; position: relative; }
+.call-screen.video { padding: 0; }
+.call-screen.video #remoteVideo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.call-screen.video #localVideo { position: absolute; right: 14px; top: 14px; width: 96px; height: 128px; object-fit: cover; border-radius: 14px; border: 2px solid rgba(255,255,255,.35); }
+.call-top { text-align: center; display: grid; gap: 8px; justify-items: center; margin-top: 12vh; }
+.call-screen.video .call-top, .call-screen.video .call-info { position: relative; z-index: 2; }
+.call-avatar { width: 118px; height: 118px; border-radius: 999px; overflow: hidden; background: #3a2a20; display: grid; place-items: center; }
+.call-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.call-screen h2 { color: #FBF6EF; font-size: 22px; }
+.call-info { position: relative; z-index: 2; display: grid; justify-items: center; gap: 2px; font-size: 18px; font-variant-numeric: tabular-nums; }
+.call-actions { position: relative; z-index: 3; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; justify-content: center; }
+.call-btn { width: 64px; height: 64px; border-radius: 999px; border: 0; font-size: 22px; display: grid; place-items: center; cursor: pointer; background: rgba(255,255,255,.14); color: #FBF6EF; }
+.call-btn.small { width: 50px; height: 50px; font-size: 18px; }
+.call-btn.on { background: rgba(255,255,255,.4); }
+.call-btn.accept { background: #4E8C6A; }
+.call-btn.decline { background: #C0503E; }
+
+/* gift floating over a call */
+.call-gift { position: absolute; left: 50%; bottom: 26%; transform: translateX(-50%); display: grid; justify-items: center; gap: 4px; animation: giftFloat 2.6s ease-out forwards; z-index: 5; pointer-events: none; }
+.call-gift .e { font-size: 64px; filter: drop-shadow(0 6px 18px rgba(0,0,0,.45)); }
+.call-gift .n { font-size: 14px; color: #FBF6EF; background: rgba(0,0,0,.35); padding: 3px 10px; border-radius: 999px; }
+@keyframes giftFloat { 0% { opacity: 0; transform: translate(-50%, 24px) scale(.7); } 15% { opacity: 1; transform: translate(-50%, 0) scale(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -60px) scale(1.05); } }
+
+/* gift art (PNG set in public/gifts, transparent, 512px) */
+.gift-ico { width: 42px; height: 42px; object-fit: contain; display: block; }
+.gift-ico-lg { width: 54px; height: 54px; object-fit: contain; display: block; }
+.gift-ico-call { width: 104px; height: 104px; object-fit: contain; display: block; filter: drop-shadow(0 8px 20px rgba(0,0,0,.45)); }
+.gift .e img { width: 52px; height: 52px; object-fit: contain; display: block; }
+.call-gift .e { display: grid; place-items: center; }
+
+/* unread badge sits on the green pill's shoulder, not on the icon */
+.tabbar .tab .dot { position: absolute; top: 1px; right: calc(50% - 27px); min-width: 17px; height: 17px; padding: 0 4px; border-radius: 999px; background: var(--danger); color: #fff; font-size: 10.5px; font-weight: 800; line-height: 1; display: grid; place-items: center; z-index: 3; box-shadow: 0 1px 3px rgba(120,30,20,.35), inset 0 1px 0 rgba(255,255,255,.35); }
+
+/* ---------- right to left (Arabic) ---------- */
+/* Direction is set on <html dir="rtl"> by i18n.js; only the pieces that do not
+   mirror on their own are handled here. Turkish (ltr) is untouched. */
+[dir="rtl"] body { text-align: right; }
+[dir="rtl"] .topbar { flex-direction: row-reverse; }
+[dir="rtl"] .topbar h1 { text-align: right; }
+[dir="rtl"] .tabbar { flex-direction: row-reverse; }
+[dir="rtl"] .icon-btn.b svg { transform: scaleX(-1); }
+[dir="rtl"] .bubble.me { align-self: flex-start; border-bottom-right-radius: 18px; border-bottom-left-radius: 6px; }
+[dir="rtl"] .bubble.them { align-self: flex-end; border-bottom-left-radius: 18px; border-bottom-right-radius: 6px; }
+[dir="rtl"] .kv > span:first-child, [dir="rtl"] .kv > b { text-align: right; }
+[dir="rtl"] .stack, [dir="rtl"] .screen { text-align: right; }
+[dir="rtl"] input, [dir="rtl"] textarea { text-align: right; }
+[dir="rtl"] .center { text-align: center; }
+[dir="rtl"] .tabbar .tab .dot { right: auto; left: calc(50% - 27px); }
+
+/* stronger shine on the primary action button, on every screen.
+   Same brand ramp and the same dark ink on top, so contrast does not move; only the
+   light on the surface changes: a brighter cap, a crisp top edge and a deeper base. */
+.btn:not(.secondary):not(.ghost):not(.danger):not(.off) {
+  box-shadow: inset 0 3px 0 rgba(255,255,255,.92), inset 0 1px 2px rgba(255,255,255,.75), inset 0 -6px 12px rgba(0,0,0,.20), var(--glow), 0 2px 6px rgba(150,96,61,.22);
+}
+.btn:not(.secondary):not(.ghost):not(.danger):not(.off)::before {
+  left: 2px; right: 2px; top: 1px; height: 60%;
+  background: linear-gradient(180deg, rgba(255,255,255,.95) 0%, rgba(255,255,255,.55) 24%, rgba(255,255,255,.22) 55%, rgba(255,255,255,0) 100%);
+}
+.btn:not(.secondary):not(.ghost):not(.danger):not(.off)::after {
+  left: 6%; right: 6%; bottom: 3px; height: 40%;
+  background: linear-gradient(0deg, rgba(90,50,25,.20), rgba(0,0,0,0));
+}
+
+/* The file input itself covers its button: a tap lands on the input, not on a label,
+   which is the only form iOS Safari reliably opens the camera or the picker for. */
+.file-overlay { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; z-index: 5; font-size: 0; }
+
+/* ---------- gloss pass: one light source for the whole app ----------
+   The user asked for the whole app to feel glossy, the way Tinder does. Everything below is
+   built from the palette tokens (surface, accent, bg) with color-mix, so every theme inherits
+   it: the light themes get a warm cream light, Gece gets a low grey lift on the same surfaces.
+   Nothing here sits over a photo or over body text: the sheen is painted into the background
+   layers of the surface, not laid on top of the content. */
+
+:root {
+  /* the room around the app: one soft light from above, one warm bounce from below */
+  --bg-aura-1: color-mix(in srgb, #FFFFFF 78%, transparent);
+  --bg-aura-2: color-mix(in srgb, var(--accent) 15%, transparent);
+  --bg-grad:
+    radial-gradient(118% 60% at 50% -14%, var(--bg-aura-1) 0%, transparent 66%),
+    radial-gradient(96% 46% at 50% 104%, var(--bg-aura-2) 0%, transparent 62%),
+    linear-gradient(180deg, color-mix(in srgb, var(--bg) 97%, #FFFFFF) 0%, var(--bg) 34%, color-mix(in srgb, var(--bg) 92%, var(--accent-soft)) 100%);
+
+  /* every card, tile, chip and bar: a diagonal glass streak, a soft cap, then the base ramp */
+  --surface-grad:
+    linear-gradient(114deg, color-mix(in srgb, #FFFFFF 66%, transparent) 0%, transparent 36%),
+    radial-gradient(64% 42% at 14% -6%, color-mix(in srgb, #FFFFFF 72%, transparent) 0%, transparent 70%),
+    radial-gradient(120% 78% at 50% -12%, color-mix(in srgb, #FFFFFF 60%, transparent) 0%, transparent 62%),
+    linear-gradient(180deg, var(--surface-top) 0%, color-mix(in srgb, var(--surface) 96%, var(--accent-soft)) 40%, color-mix(in srgb, var(--surface) 84%, var(--accent-soft)) 100%);
+
+  /* the bright edge of the glass, tinted by the surface so it never reads as a white outline */
+  --glass-edge: color-mix(in srgb, var(--surface) 38%, #FFFFFF);
+  --glass-edge-soft: color-mix(in srgb, var(--surface) 62%, #FFFFFF);
+}
+[data-theme="gece"], [data-skin="gece"] {
+  --bg-aura-1: color-mix(in srgb, #FFFFFF 7%, transparent);
+  --bg-aura-2: color-mix(in srgb, var(--accent) 13%, transparent);
+  --surface-grad:
+    linear-gradient(114deg, color-mix(in srgb, #FFFFFF 7%, transparent) 0%, transparent 32%),
+    radial-gradient(120% 78% at 50% -12%, color-mix(in srgb, #FFFFFF 9%, transparent) 0%, transparent 62%),
+    linear-gradient(180deg, color-mix(in srgb, var(--surface) 93%, #FFFFFF) 0%, var(--surface) 46%, color-mix(in srgb, var(--surface) 86%, #000000) 100%);
+  --glass-edge: color-mix(in srgb, var(--surface) 62%, #FFFFFF);
+  --glass-edge-soft: color-mix(in srgb, var(--surface) 80%, #FFFFFF);
+}
+
+/* the page itself: fixed aura, so it does not slide under the content while scrolling */
+body { background: var(--bg-grad); background-attachment: fixed; }
+
+/* cards: a deeper seat and a crisp top edge, so they float off the cream instead of sitting on it */
+.card, .sheet, .pack, .gift {
+  box-shadow: inset 0 1px 0 var(--glass-edge), inset 0 -14px 24px color-mix(in srgb, var(--accent) 5%, transparent), 0 16px 30px rgba(122, 74, 46, .13), 0 3px 8px rgba(122, 74, 46, .07), 0 1px 2px rgba(122, 74, 46, .05);
+}
+[data-theme="gece"] .card, [data-theme="gece"] .sheet, [data-theme="gece"] .pack, [data-theme="gece"] .gift,
+[data-skin="gece"] .card, [data-skin="gece"] .sheet, [data-skin="gece"] .pack, [data-skin="gece"] .gift {
+  box-shadow: inset 0 1px 0 var(--glass-edge), inset 0 -14px 24px rgba(0, 0, 0, .22), 0 16px 30px rgba(0, 0, 0, .46), 0 3px 8px rgba(0, 0, 0, .3);
+}
+
+/* the two bars are glass over the content, not painted slabs */
+.tabbar, .chat-bar {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--surface) 84%, transparent) 0%, color-mix(in srgb, var(--surface) 93%, var(--accent-soft)) 100%);
+  backdrop-filter: blur(18px) saturate(1.3);
+  -webkit-backdrop-filter: blur(18px) saturate(1.3);
+}
+.tabbar { box-shadow: inset 0 1px 0 var(--glass-edge), inset 0 -10px 18px color-mix(in srgb, var(--accent) 5%, transparent), 0 -12px 26px rgba(122, 74, 46, .10); }
+.chat-bar { box-shadow: inset 0 1px 0 var(--glass-edge), 0 -10px 22px rgba(122, 74, 46, .09); }
+.topbar { backdrop-filter: blur(16px) saturate(1.3); -webkit-backdrop-filter: blur(16px) saturate(1.3); box-shadow: inset 0 2px 0 var(--glass-edge), 0 8px 20px rgba(122, 74, 46, .09); }
+
+/* list rows join the same family instead of staying flat white */
+.item { background: var(--surface-grad); box-shadow: inset 0 1px 0 var(--glass-edge-soft), 0 5px 12px rgba(122, 74, 46, .05); }
+
+/* gift tiles: a warm halo behind his 3D art and a soft contact shadow under it, so the art sits
+   in the tile rather than on it. The art itself is untouched. */
+.gift { background: radial-gradient(78% 58% at 50% 34%, color-mix(in srgb, var(--accent) 11%, transparent) 0%, transparent 72%), var(--surface-grad); }
+.gift .e img, .gift-ico, .gift-ico-lg { filter: drop-shadow(0 5px 9px rgba(90, 55, 30, .20)); }
+.gift-ico-call { filter: drop-shadow(0 10px 22px rgba(0, 0, 0, .5)); }
+
+/* chat: the received bubble gets the glass cap, the sent one keeps its brand gloss but gains a
+   brighter edge. Both are background layers, so the text never sits under a white wash. */
+.bubble.them { background: radial-gradient(130% 84% at 50% -22%, color-mix(in srgb, #FFFFFF 62%, transparent) 0%, transparent 62%), var(--surface-grad); box-shadow: inset 0 1px 0 var(--glass-edge), 0 5px 12px rgba(122, 74, 46, .07); }
+.bubble.me { box-shadow: inset 0 2px 0 color-mix(in srgb, #FFFFFF 72%, transparent), inset 0 1px 1px rgba(255, 255, 255, .35), inset 0 -6px 12px rgba(90, 50, 25, .10), 0 6px 16px rgba(120, 84, 58, .22); }
+
+/* the deck card: keep the photo clean, gloss only where there is no photo */
+.swipe-card { box-shadow: var(--shadow), inset 0 1px 0 var(--glass-edge), 0 18px 40px rgba(122, 74, 46, .16); }
+.swipe-card .info { background: linear-gradient(to top, rgba(18, 12, 9, .10) 0%, rgba(18, 12, 9, 0) 100%); }
+
+/* gold surfaces keep one metal, and the coin chip gets the same light as everything else */
+.coin-chip { background: linear-gradient(180deg, #FFFDF8 0%, #FFF2DA 58%, #F5DFB6 100%); box-shadow: inset 0 1px 0 var(--glass-edge), 0 5px 12px rgba(233, 168, 92, .30); }
+.gold-hero { box-shadow: inset 0 2px 0 color-mix(in srgb, #FFFFFF 62%, transparent), inset 0 -12px 22px rgba(160, 110, 40, .12), 0 14px 30px rgba(120, 84, 58, .24); }
+
+/* ---------- small pill controls: physical keys ----------
+   The four controls on Profil (Kartta göster, Dil, Dokunma sesleri, Arama isteği al) are keys,
+   not tinted pills: a beveled foot, a bright cap, a soft drop shadow. On is raised, off is
+   pressed in. Every other small pill in the app is the same class, so there is one language. */
+.btn.sm { min-height: 38px; padding: 0 16px; font-size: 13.5px; font-weight: 700; letter-spacing: .01em; }
+/* cream key: the face is fixed cream on every theme (light and Gece alike).
+   All of the dimension comes from light and shadow - a bright cap, a bevel foot and a soft drop shadow. */
+.btn.sm:not(.ghost):not(.off):not(.danger):not(.secondary) {
+  color: #3B2A1C;
+  border: 1px solid #DCC5A4;
+  background: linear-gradient(180deg, #FFFDF8 0%, #F8EFE1 46%, #EBDAC1 100%);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, .96),
+    inset 0 1px 1px rgba(255, 255, 255, .72),
+    inset 0 -3px 0 rgba(138, 90, 56, .10),
+    inset 0 -10px 14px rgba(138, 90, 56, .08),
+    0 3px 0 #CDB08C,
+    0 8px 14px rgba(90, 58, 36, .20),
+    0 1px 2px rgba(90, 58, 36, .12);
+}
+.btn.sm:not(.ghost):not(.off):not(.danger):not(.secondary)::before {
+  left: 3px; right: 3px; top: 2px; height: 52%;
+  background: linear-gradient(180deg, color-mix(in srgb, #FFFFFF 78%, transparent) 0%, color-mix(in srgb, #FFFFFF 34%, transparent) 45%, color-mix(in srgb, #FFFFFF 0%, transparent) 100%);
+}
+/* pressed: the key travels down onto its foot and the light comes from inside */
+.btn.sm:not(.ghost):not(.off):not(.danger):not(.secondary):active {
+  transform: translateY(3px);
+  background: linear-gradient(180deg, #EFE1CC 0%, #E7D5B9 58%, #E2CFB1 100%);
+  box-shadow:
+    inset 0 5px 10px rgba(106, 63, 34, .34),
+    inset 0 2px 3px rgba(106, 63, 34, .28),
+    inset 0 -1px 0 rgba(255, 255, 255, .55),
+    0 1px 0 #C6A781,
+    0 2px 4px rgba(90, 58, 36, .16);
+}
+.btn.sm:not(.ghost):not(.off):not(.danger):not(.secondary):active::before { opacity: .35; }
+
+/* off: the same key, pushed in. Muted label, sunken face, no foot. */
+.btn.sm.off {
+  color: #7B6752;
+  border: 1px solid #D6BE9C;
+  background: linear-gradient(180deg, #F3E7D4 0%, #EFE2CE 58%, #E9DAC2 100%);
+  box-shadow:
+    inset 0 5px 9px rgba(138, 90, 56, .26),
+    inset 0 1px 2px rgba(138, 90, 56, .20),
+    inset 0 -1px 0 rgba(255, 255, 255, .70),
+    0 1px 2px rgba(90, 58, 36, .06);
+  transform: translateY(1px);
+}
+.btn.sm.off::before { display: none; }
+
+/* cafe row: the whole row is one tap target, the pin is its own button */
+.place-row { display: flex; align-items: center; gap: 10px; padding: 8px 10px; }
+.place-main { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; background: none; border: 0; padding: 6px 2px; text-align: start; cursor: pointer; color: inherit; font: inherit; }
+.place-text { display: grid; gap: 2px; min-width: 0; }
+.place-text .coins { font-weight: 750; }
+.place-main .price-g { margin-left: auto; flex: none; }
+.place-main:active .price-g { transform: translateY(1px); }
+.map-pin { flex: none; width: 38px; height: 38px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-grad); color: var(--brand-text); display: grid; place-items: center; cursor: pointer; box-shadow: var(--surface-rim), 0 3px 8px rgba(150,96,61,.10); }
+.map-pin:active { transform: translateY(1px); box-shadow: inset 0 2px 5px rgba(122,74,46,.18); }
+/* plainly says how many coins are missing instead of refusing in silence */
+.note-warn { font-size: 13.5px; line-height: 1.4; padding: 9px 11px; border-radius: 12px; background: color-mix(in srgb, var(--danger) 12%, var(--surface)); border: 1px solid color-mix(in srgb, var(--danger) 32%, var(--line)); }
+.note-warn b { color: var(--danger); }
+
+/* the quieter secondary action keeps a light bevel so it does not read as flat next to the keys */
+.btn.sm.ghost, .btn.sm.secondary {
+  box-shadow:
+    inset 0 2px 0 var(--glass-edge),
+    inset 0 -2px 0 color-mix(in srgb, #7A4A2E 9%, transparent),
+    0 2px 0 color-mix(in srgb, #7A4A2E 9%, transparent),
+    0 5px 10px rgba(122, 74, 46, .09);
+}
+.btn.sm.ghost:active, .btn.sm.secondary:active { transform: translateY(1px); box-shadow: inset 0 2px 5px color-mix(in srgb, #7A4A2E 18%, transparent), 0 1px 2px rgba(122, 74, 46, .10); }
