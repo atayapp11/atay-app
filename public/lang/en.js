@@ -457,7 +457,7 @@ export default {
   "Hesabın silindi.": "Your account was deleted.",
   "Doğrulama reddedildi": "Verification was rejected",
   "altın/dk": "coins/min",
-  "Ekranda başlar, masada biter.": "Starts on screen, ends at the table.",
+  "Kaydır, tanış, buluş.": "Swipe, chat, meet.",
   "Devam ederek Kullanım Koşulları ve Gizlilik Politikası'nı kabul edersin.": "By continuing you accept the Terms of Use and the Privacy Policy.",
   "18 yaş ve üzeri": "18 and over",
 };

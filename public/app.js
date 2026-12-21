@@ -492,7 +492,7 @@ const authShell = (o = {}) => `
 
 // --- auth: phone ---
 views.auth = () => authShell({
-  headline: 'Ekranda başlar, masada biter.',
+  headline: 'Kaydır, tanış, buluş.',
   body: `
     <form class="auth-card" data-form="phone">
       <div class="field">

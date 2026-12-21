@@ -457,7 +457,7 @@ export default {
   "Hesabın silindi.": "Dein Konto wurde gelöscht.",
   "Doğrulama reddedildi": "Die Verifizierung wurde abgelehnt",
   "altın/dk": "Münzen/Min.",
-  "Ekranda başlar, masada biter.": "Beginnt am Bildschirm, endet am Tisch.",
+  "Kaydır, tanış, buluş.": "Wischen, kennenlernen, treffen.",
   "Devam ederek Kullanım Koşulları ve Gizlilik Politikası'nı kabul edersin.": "Mit dem Fortfahren akzeptierst du die Nutzungsbedingungen und die Datenschutzerklärung.",
   "18 yaş ve üzeri": "Ab 18 Jahren",
 };
